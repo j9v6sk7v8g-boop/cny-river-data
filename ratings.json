@@ -100,21 +100,21 @@
  "conditions": {
   "crowded": true,
   "dam_cfs": 185,
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "pineville_cfs": 281,
   "water_f": 44,
   "water_src": "Whitaker's (Orvis) Nov 24"
  },
  "errors": [
-  "DSR: newest Nov 27 (whole DSR slow to good, density high, Pineville 281 cfs); no sections, water temp or colors named.",
-  "Whitaker's: newest post Nov 25 is holiday hours only; last fishing post Nov 23; Orvis fallback still Nov 24 (outside D-1 window).",
-  "On The Water: Nov 25 Upstate report has no Salmon River section; not used.",
-  "DEC hotline: Nov 20 to Dec 4 (flows as of Nov 18), unchanged.",
+  "DSR: newest Nov 27 (whole DSR slow to good, density high, dam 185, Pineville 281 cfs); no Nov 28 report yet; no sections, water temp or colors named.",
+  "Whitaker's: newest post Nov 25 is holiday hours only; last fishing post Nov 23 (outside D-1 window); header shows water 45F undated, not used.",
+  "On The Water: newest Nov 25 Upstate report has no Salmon River section; not used.",
+  "DEC hotline: Nov 20 to Dec 4 (Salmon River entry as of Nov 18), unchanged.",
   "Paul's Guide Service: newest still Nov 23.",
   "Dette Flies: newest visible entry Sept 21 (stale).",
   "Beaverkill weekly: newest Oct 4 (stale).",
-  "West Branch Angler: still Nov 16 update (now outside 10-day window).",
-  "Trout Town Flies / Catskills search: no reports dated within 10 days found."
+  "West Branch Angler: still Nov 16 update (outside 10-day window).",
+  "Trout Town Flies / Catskills searches: no reports dated within 10 days found."
  ],
  "reports": [
   {
@@ -897,34 +897,7 @@
    "src": "DSR Nov 18 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-17",
-   "density": "high",
-   "note": "Good across the run, most anglers hooking steelhead; heavy pressure within angler limit, 41°F.",
-   "rating": "good",
-   "src": "DSR Nov 17 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-11-17",
-   "density": "high",
-   "note": "Good across the run, most anglers hooking steelhead; heavy pressure within angler limit, 41°F.",
-   "rating": "good",
-   "src": "DSR Nov 17 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-11-17",
-   "density": "high",
-   "note": "Good across the run, most anglers hooking steelhead; heavy pressure within angler limit, 41°F.",
-   "rating": "good",
-   "src": "DSR Nov 17 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/"
   }
  ],
- "updated": "2026-11-27 19:47 ET"
+ "updated": "2026-11-28 12:48 ET"
 }
