@@ -100,14 +100,14 @@
  "conditions": {
   "crowded": true,
   "dam_cfs": 185,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "pineville_cfs": 324,
   "water_f": 44,
   "water_src": "Whitaker's (Orvis) Nov 24"
  },
  "errors": [
-  "DSR: Nov 28 report (whole DSR slow but steady, density high, dam 185, Pineville 324 cfs); no sections, AM/PM, water temp or colors named.",
-  "Whitaker's: newest post Nov 25 is holiday notice only; header water 45F undated, not used.",
+  "DSR: newest report still Nov 28 (whole DSR slow but steady, density high, dam 185, Pineville 324 cfs); no newer report, no sections, water temp or colors.",
+  "Whitaker's: newest post Nov 25 is a holiday notice only; header water 45F undated, not used.",
   "On The Water: newest Nov 25 Upstate report has no Salmon River section; not used.",
   "DEC hotline: Nov 20 to Dec 4 (Salmon River as of Nov 18), unchanged.",
   "Paul's Guide Service: newest still Nov 23.",
@@ -834,97 +834,7 @@
    "src": "DSR Nov 19 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-18",
-   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 18",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
-  },
-  {
-   "date": "2026-11-18",
-   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 18",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
-  },
-  {
-   "date": "2026-11-18",
-   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 18",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
-  },
-  {
-   "date": "2026-11-18",
-   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 18",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
-  },
-  {
-   "date": "2026-11-18",
-   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 18",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
-  },
-  {
-   "date": "2026-11-18",
-   "density": "low",
-   "note": "Moderate success, most hookups mid-run; 185 cfs release, 43°F; light angler volume.",
-   "rating": "moderate",
-   "src": "DSR Nov 18 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-18",
-   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 18",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
-  },
-  {
-   "date": "2026-11-18",
-   "density": "low",
-   "note": "Moderate success, most hookups mid-run; 185 cfs release, 43°F; light angler volume.",
-   "rating": "moderate",
-   "src": "DSR Nov 18 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-18",
-   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 18",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
-  },
-  {
-   "date": "2026-11-18",
-   "density": "low",
-   "note": "Moderate success, most hookups mid-run; 185 cfs release, 43°F; light angler volume.",
-   "rating": "moderate",
-   "src": "DSR Nov 18 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-11-28 19:47 ET"
+ "updated": "2026-11-29 12:47 ET"
 }
