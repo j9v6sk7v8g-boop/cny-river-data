@@ -101,22 +101,49 @@
   "crowded": true,
   "dam_cfs": 185,
   "date": "2026-11-28",
-  "pineville_cfs": 281,
+  "pineville_cfs": 324,
   "water_f": 44,
   "water_src": "Whitaker's (Orvis) Nov 24"
  },
  "errors": [
-  "DSR: newest Nov 27 (whole DSR slow to good, density high, dam 185, Pineville 281 cfs); no Nov 28 report yet; no sections, water temp or colors named.",
-  "Whitaker's: newest post Nov 25 is holiday hours only; last fishing post Nov 23 (outside D-1 window); header shows water 45F undated, not used.",
+  "DSR: Nov 28 report (whole DSR slow but steady, density high, dam 185, Pineville 324 cfs); no sections, AM/PM, water temp or colors named.",
+  "Whitaker's: newest post Nov 25 is holiday notice only; header water 45F undated, not used.",
   "On The Water: newest Nov 25 Upstate report has no Salmon River section; not used.",
-  "DEC hotline: Nov 20 to Dec 4 (Salmon River entry as of Nov 18), unchanged.",
+  "DEC hotline: Nov 20 to Dec 4 (Salmon River as of Nov 18), unchanged.",
   "Paul's Guide Service: newest still Nov 23.",
-  "Dette Flies: newest visible entry Sept 21 (stale).",
+  "Dette Flies: newest entry Sept 21 (stale).",
   "Beaverkill weekly: newest Oct 4 (stale).",
-  "West Branch Angler: still Nov 16 update (outside 10-day window).",
+  "West Branch Angler (Orvis): last updated Nov 16 (outside 10-day window).",
   "Trout Town Flies / Catskills searches: no reports dated within 10 days found."
  ],
  "reports": [
+  {
+   "date": "2026-11-28",
+   "density": "high",
+   "note": "Whole DSR slow but steady for steelhead; one coho landed; good clarity with slight stain.",
+   "rating": "slow",
+   "src": "DSR Nov 28 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/28/116325/"
+  },
+  {
+   "date": "2026-11-28",
+   "density": "high",
+   "note": "Whole DSR slow but steady for steelhead; one coho landed; good clarity with slight stain.",
+   "rating": "slow",
+   "src": "DSR Nov 28 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/28/116325/"
+  },
+  {
+   "date": "2026-11-28",
+   "density": "high",
+   "note": "Whole DSR slow but steady for steelhead; one coho landed; good clarity with slight stain.",
+   "rating": "slow",
+   "src": "DSR Nov 28 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/28/116325/"
+  },
   {
    "date": "2026-11-27",
    "density": "high",
@@ -252,6 +279,15 @@
   },
   {
    "date": "2026-11-24",
+   "density": "moderate",
+   "note": "Slow mornings improving to moderate afternoons; steelhead plus one coho landed; low flows.",
+   "rating": "slowmod",
+   "src": "DSR Nov 24 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-11-24",
    "note": "Steelhead scattered top to bottom, holding in pocket and transition water; egg patterns, streamers, nymphs producing steady results.",
    "rating": "scattered",
    "scope": "river",
@@ -261,6 +297,15 @@
   },
   {
    "date": "2026-11-24",
+   "density": "moderate",
+   "note": "Slow mornings improving to moderate afternoons; steelhead plus one coho landed; low flows.",
+   "rating": "slowmod",
+   "src": "DSR Nov 24 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-11-24",
    "note": "Steelhead scattered top to bottom, holding in pocket and transition water; egg patterns, streamers, nymphs producing steady results.",
    "rating": "scattered",
    "scope": "river",
@@ -274,24 +319,6 @@
    "note": "Slow mornings improving to moderate afternoons; steelhead plus one coho landed; low flows.",
    "rating": "slowmod",
    "src": "DSR Nov 24 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-24",
-   "density": "moderate",
-   "note": "Slow mornings improving to moderate afternoons; steelhead plus one coho landed; low flows.",
-   "rating": "slowmod",
-   "src": "DSR Nov 24 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-24",
-   "density": "moderate",
-   "note": "Slow mornings improving to moderate afternoons; steelhead plus one coho landed; low flows.",
-   "rating": "slowmod",
-   "src": "DSR Nov 24 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
@@ -306,60 +333,6 @@
   },
   {
    "date": "2026-11-23",
-   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 23",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
-  },
-  {
-   "date": "2026-11-23",
-   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 23",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
-  },
-  {
-   "date": "2026-11-23",
-   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 23",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
-  },
-  {
-   "date": "2026-11-23",
-   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 23",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
-  },
-  {
-   "date": "2026-11-23",
-   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 23",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
-  },
-  {
-   "date": "2026-11-23",
-   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 23",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
-  },
-  {
-   "date": "2026-11-23",
    "note": "Steelhead fishing very good despite low water; fish spread lower to upper river; egg patterns most consistent.",
    "rating": "good",
    "scope": "river",
@@ -369,12 +342,30 @@
   },
   {
    "date": "2026-11-23",
+   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 23",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
+  },
+  {
+   "date": "2026-11-23",
    "note": "Steelhead fishing very good despite low water; fish spread lower to upper river; egg patterns most consistent.",
    "rating": "good",
    "scope": "river",
    "src": "Paul's Guide Service Nov 23",
    "stretch": "pulaski",
    "url": "https://paulsguideservice.com/trip-reports/salmon-river-fishing-report-november-23-2026/"
+  },
+  {
+   "date": "2026-11-23",
+   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 23",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
   },
   {
    "date": "2026-11-23",
@@ -387,6 +378,15 @@
   },
   {
    "date": "2026-11-23",
+   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 23",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
+  },
+  {
+   "date": "2026-11-23",
    "note": "Steelhead fishing very good despite low water; fish spread lower to upper river; egg patterns most consistent.",
    "rating": "good",
    "scope": "river",
@@ -396,6 +396,15 @@
   },
   {
    "date": "2026-11-23",
+   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 23",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
+  },
+  {
+   "date": "2026-11-23",
    "note": "Steelhead fishing very good despite low water; fish spread lower to upper river; egg patterns most consistent.",
    "rating": "good",
    "scope": "river",
@@ -405,12 +414,48 @@
   },
   {
    "date": "2026-11-23",
+   "density": "high",
+   "note": "Moderate success across the DSR, middle portion most productive; 185 cfs dam, 45°F.",
+   "rating": "moderate",
+   "src": "DSR Nov 23 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/23/116111/"
+  },
+  {
+   "date": "2026-11-23",
+   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 23",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
+  },
+  {
+   "date": "2026-11-23",
    "note": "Steelhead fishing very good despite low water; fish spread lower to upper river; egg patterns most consistent.",
    "rating": "good",
    "scope": "river",
    "src": "Paul's Guide Service Nov 23",
    "stretch": "dsrMid",
    "url": "https://paulsguideservice.com/trip-reports/salmon-river-fishing-report-november-23-2026/"
+  },
+  {
+   "date": "2026-11-23",
+   "density": "high",
+   "note": "Moderate success across the DSR, middle portion most productive; 185 cfs dam, 45°F.",
+   "rating": "moderate",
+   "src": "DSR Nov 23 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/23/116111/"
+  },
+  {
+   "date": "2026-11-23",
+   "note": "Good day reported, best early and late; steelhead scattered top to bottom in pocket and transition water; pressure up.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 23",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1209"
   },
   {
    "date": "2026-11-23",
@@ -420,24 +465,6 @@
    "src": "Paul's Guide Service Nov 23",
    "stretch": "dsrLower",
    "url": "https://paulsguideservice.com/trip-reports/salmon-river-fishing-report-november-23-2026/"
-  },
-  {
-   "date": "2026-11-23",
-   "density": "high",
-   "note": "Moderate success across the DSR, middle portion most productive; 185 cfs dam, 45°F.",
-   "rating": "moderate",
-   "src": "DSR Nov 23 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/23/116111/"
-  },
-  {
-   "date": "2026-11-23",
-   "density": "high",
-   "note": "Moderate success across the DSR, middle portion most productive; 185 cfs dam, 45°F.",
-   "rating": "moderate",
-   "src": "DSR Nov 23 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/23/116111/"
   },
   {
    "date": "2026-11-23",
@@ -522,6 +549,15 @@
   },
   {
    "date": "2026-11-21",
+   "density": "high",
+   "note": "Slow to moderate across the run; steelhead mainly, most action still in the middle portion.",
+   "rating": "slowmod",
+   "src": "DSR Nov 21 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-11-21",
    "note": "Another good day in low water; steelhead scattered top to bottom, best early and late; pressure up.",
    "rating": "good",
    "scope": "river",
@@ -531,6 +567,15 @@
   },
   {
    "date": "2026-11-21",
+   "density": "high",
+   "note": "Slow to moderate across the run; steelhead mainly, most action still in the middle portion.",
+   "rating": "slowmod",
+   "src": "DSR Nov 21 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-11-21",
    "note": "Another good day in low water; steelhead scattered top to bottom, best early and late; pressure up.",
    "rating": "good",
    "scope": "river",
@@ -544,53 +589,8 @@
    "note": "Slow to moderate across the run; steelhead mainly, most action still in the middle portion.",
    "rating": "slowmod",
    "src": "DSR Nov 21 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-11-21",
-   "density": "high",
-   "note": "Slow to moderate across the run; steelhead mainly, most action still in the middle portion.",
-   "rating": "slowmod",
-   "src": "DSR Nov 21 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-11-21",
-   "density": "high",
-   "note": "Slow to moderate across the run; steelhead mainly, most action still in the middle portion.",
-   "rating": "slowmod",
-   "src": "DSR Nov 21 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-11-20",
-   "density": "high",
-   "note": "Moderate success, high angler volume; most productivity in middle of the run. 45°F, Pineville 236 cfs.",
-   "rating": "moderate",
-   "src": "DSR Nov 20 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/20/115986/"
-  },
-  {
-   "date": "2026-11-20",
-   "density": "high",
-   "note": "Moderate success, high angler volume; most productivity in middle of the run. 45°F, Pineville 236 cfs.",
-   "rating": "moderate",
-   "src": "DSR Nov 20 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/20/115986/"
-  },
-  {
-   "date": "2026-11-20",
-   "density": "high",
-   "note": "Moderate success, high angler volume; most productivity in middle of the run. 45°F, Pineville 236 cfs.",
-   "rating": "moderate",
-   "src": "DSR Nov 20 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/20/115986/"
   },
   {
    "date": "2026-11-20",
@@ -630,6 +630,15 @@
   },
   {
    "date": "2026-11-20",
+   "density": "high",
+   "note": "Moderate success, high angler volume; most productivity in middle of the run. 45°F, Pineville 236 cfs.",
+   "rating": "moderate",
+   "src": "DSR Nov 20 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/20/115986/"
+  },
+  {
+   "date": "2026-11-20",
    "note": "Salmon slowing river-wide; browns and a few steelhead caught; try floating eggs or beads.",
    "rating": "slow",
    "scope": "river",
@@ -639,12 +648,30 @@
   },
   {
    "date": "2026-11-20",
+   "density": "high",
+   "note": "Moderate success, high angler volume; most productivity in middle of the run. 45°F, Pineville 236 cfs.",
+   "rating": "moderate",
+   "src": "DSR Nov 20 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/20/115986/"
+  },
+  {
+   "date": "2026-11-20",
    "note": "Salmon slowing river-wide; browns and a few steelhead caught; try floating eggs or beads.",
    "rating": "slow",
    "scope": "river",
    "src": "DEC hotline Nov 20–Dec 4",
    "stretch": "dsrMid",
    "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-11-20",
+   "density": "high",
+   "note": "Moderate success, high angler volume; most productivity in middle of the run. 45°F, Pineville 236 cfs.",
+   "rating": "moderate",
+   "src": "DSR Nov 20 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/20/115986/"
   },
   {
    "date": "2026-11-20",
@@ -666,60 +693,6 @@
   },
   {
    "date": "2026-11-19",
-   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 19",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
-  },
-  {
-   "date": "2026-11-19",
-   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 19",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
-  },
-  {
-   "date": "2026-11-19",
-   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 19",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
-  },
-  {
-   "date": "2026-11-19",
-   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 19",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
-  },
-  {
-   "date": "2026-11-19",
-   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 19",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
-  },
-  {
-   "date": "2026-11-19",
-   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 19",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
-  },
-  {
-   "date": "2026-11-19",
    "note": "Steelhead spread through the whole river; county intro calls fishing excellent; target fast water; 8-10mm beads.",
    "rating": "good",
    "scope": "river",
@@ -729,12 +702,30 @@
   },
   {
    "date": "2026-11-19",
+   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 19",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
+  },
+  {
+   "date": "2026-11-19",
    "note": "Steelhead spread through the whole river; county intro calls fishing excellent; target fast water; 8-10mm beads.",
    "rating": "good",
    "scope": "river",
    "src": "On The Water Nov 19",
    "stretch": "pulaski",
    "url": "https://onthewater.com/fishing-reports/2026/11/upstate-and-western-new-york-fishing-report-november-19-2026"
+  },
+  {
+   "date": "2026-11-19",
+   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 19",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
   },
   {
    "date": "2026-11-19",
@@ -747,6 +738,15 @@
   },
   {
    "date": "2026-11-19",
+   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 19",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
+  },
+  {
+   "date": "2026-11-19",
    "note": "Steelhead spread through the whole river; county intro calls fishing excellent; target fast water; 8-10mm beads.",
    "rating": "good",
    "scope": "river",
@@ -756,29 +756,20 @@
   },
   {
    "date": "2026-11-19",
+   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 19",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
+  },
+  {
+   "date": "2026-11-19",
    "note": "Steelhead spread through the whole river; county intro calls fishing excellent; target fast water; 8-10mm beads.",
    "rating": "good",
    "scope": "river",
    "src": "On The Water Nov 19",
    "stretch": "dsrUpper",
-   "url": "https://onthewater.com/fishing-reports/2026/11/upstate-and-western-new-york-fishing-report-november-19-2026"
-  },
-  {
-   "date": "2026-11-19",
-   "note": "Steelhead spread through the whole river; county intro calls fishing excellent; target fast water; 8-10mm beads.",
-   "rating": "good",
-   "scope": "river",
-   "src": "On The Water Nov 19",
-   "stretch": "dsrMid",
-   "url": "https://onthewater.com/fishing-reports/2026/11/upstate-and-western-new-york-fishing-report-november-19-2026"
-  },
-  {
-   "date": "2026-11-19",
-   "note": "Steelhead spread through the whole river; county intro calls fishing excellent; target fast water; 8-10mm beads.",
-   "rating": "good",
-   "scope": "river",
-   "src": "On The Water Nov 19",
-   "stretch": "dsrLower",
    "url": "https://onthewater.com/fishing-reports/2026/11/upstate-and-western-new-york-fishing-report-november-19-2026"
   },
   {
@@ -792,12 +783,48 @@
   },
   {
    "date": "2026-11-19",
+   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 19",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
+  },
+  {
+   "date": "2026-11-19",
+   "note": "Steelhead spread through the whole river; county intro calls fishing excellent; target fast water; 8-10mm beads.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Nov 19",
+   "stretch": "dsrMid",
+   "url": "https://onthewater.com/fishing-reports/2026/11/upstate-and-western-new-york-fishing-report-november-19-2026"
+  },
+  {
+   "date": "2026-11-19",
    "density": "high",
    "note": "Slow to moderate across the run, best in middle portion; high angler density, 44°F, steelhead and some browns.",
    "rating": "slowmod",
    "src": "DSR Nov 19 (whole DSR)",
    "stretch": "dsrMid",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-11-19",
+   "note": "Another good day river-wide; steelhead scattered top to bottom, best early and late; pressure rising, egg patterns producing.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 19",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1207"
+  },
+  {
+   "date": "2026-11-19",
+   "note": "Steelhead spread through the whole river; county intro calls fishing excellent; target fast water; 8-10mm beads.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Nov 19",
+   "stretch": "dsrLower",
+   "url": "https://onthewater.com/fishing-reports/2026/11/upstate-and-western-new-york-fishing-report-november-19-2026"
   },
   {
    "date": "2026-11-19",
@@ -851,24 +878,6 @@
    "scope": "river",
    "src": "Whitaker's Nov 18",
    "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
-  },
-  {
-   "date": "2026-11-18",
-   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 18",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
-  },
-  {
-   "date": "2026-11-18",
-   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 18",
-   "stretch": "dsrLower",
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
   },
   {
@@ -882,12 +891,30 @@
   },
   {
    "date": "2026-11-18",
+   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 18",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
+  },
+  {
+   "date": "2026-11-18",
    "density": "low",
    "note": "Moderate success, most hookups mid-run; 185 cfs release, 43°F; light angler volume.",
    "rating": "moderate",
    "src": "DSR Nov 18 (whole DSR)",
    "stretch": "dsrMid",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-11-18",
+   "note": "Most anglers had a good day river-wide; steelhead scattered top to bottom in pocket water; egg patterns steady; heavy pressure.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Nov 18",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1206"
   },
   {
    "date": "2026-11-18",
@@ -899,5 +926,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-11-28 12:48 ET"
+ "updated": "2026-11-28 19:47 ET"
 }

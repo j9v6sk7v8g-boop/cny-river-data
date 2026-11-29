@@ -1,10 +1,38 @@
 {
- "reports": [],
+ "reports": [
+  {
+   "date": "2026-11-28",
+   "density": "high",
+   "note": "Whole DSR slow but steady for steelhead; one coho landed; good clarity with slight stain.",
+   "rating": "slow",
+   "src": "DSR Nov 28 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/28/116325/"
+  },
+  {
+   "date": "2026-11-28",
+   "density": "high",
+   "note": "Whole DSR slow but steady for steelhead; one coho landed; good clarity with slight stain.",
+   "rating": "slow",
+   "src": "DSR Nov 28 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/28/116325/"
+  },
+  {
+   "date": "2026-11-28",
+   "density": "high",
+   "note": "Whole DSR slow but steady for steelhead; one coho landed; good clarity with slight stain.",
+   "rating": "slow",
+   "src": "DSR Nov 28 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/28/116325/"
+  }
+ ],
  "conditions": {
   "crowded": true,
   "dam_cfs": 185,
   "date": "2026-11-28",
-  "pineville_cfs": 281,
+  "pineville_cfs": 324,
   "water_f": 44,
   "water_src": "Whitaker's (Orvis) Nov 24"
  },
