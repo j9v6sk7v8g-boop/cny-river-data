@@ -1,0 +1,196 @@
+{
+ "reports": [
+  {
+   "date": "2026-12-01",
+   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "rating": "moderate",
+   "scope": "river",
+   "src": "Whitaker's Dec 1",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1212"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "rating": "moderate",
+   "scope": "river",
+   "src": "Whitaker's Dec 1",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1212"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "rating": "moderate",
+   "scope": "river",
+   "src": "Whitaker's Dec 1",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1212"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "rating": "moderate",
+   "scope": "river",
+   "src": "Whitaker's Dec 1",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1212"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "rating": "moderate",
+   "scope": "river",
+   "src": "Whitaker's Dec 1",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1212"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "rating": "moderate",
+   "scope": "river",
+   "src": "Whitaker's Dec 1",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1212"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "rating": "moderate",
+   "scope": "river",
+   "src": "Whitaker's Dec 1",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1212"
+  },
+  {
+   "date": "2026-11-30",
+   "density": "moderate",
+   "note": "Whole DSR slow to moderate, similar to recent days; steelhead plus a few coho seen; clarity about 2 ft.",
+   "rating": "slowmod",
+   "src": "DSR Nov 30 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-11-30",
+   "density": "moderate",
+   "note": "Whole DSR slow to moderate, similar to recent days; steelhead plus a few coho seen; clarity about 2 ft.",
+   "rating": "slowmod",
+   "src": "DSR Nov 30 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-11-30",
+   "density": "moderate",
+   "note": "Whole DSR slow to moderate, similar to recent days; steelhead plus a few coho seen; clarity about 2 ft.",
+   "rating": "slowmod",
+   "src": "DSR Nov 30 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  }
+ ],
+ "conditions": {
+  "crowded": false,
+  "dam_cfs": 185,
+  "date": "2026-12-01",
+  "pineville_cfs": 377,
+  "water_f": 43,
+  "water_src": "Whitaker's (page header, Dec 1)"
+ },
+ "colors": [
+  {
+   "color": "chartreuse",
+   "date": "2026-11-24",
+   "src": "Whitaker's (Orvis) Nov 24"
+  },
+  {
+   "color": "peach",
+   "date": "2026-11-24",
+   "src": "Whitaker's (Orvis) Nov 24"
+  },
+  {
+   "color": "cerise",
+   "date": "2026-11-24",
+   "src": "Whitaker's (Orvis) Nov 24"
+  },
+  {
+   "color": "pink",
+   "date": "2026-11-24",
+   "src": "Whitaker's (Orvis) Nov 24"
+  },
+  {
+   "color": "blue",
+   "date": "2026-11-24",
+   "src": "Whitaker's (Orvis) Nov 24"
+  },
+  {
+   "color": "orange",
+   "date": "2026-11-24",
+   "src": "Whitaker's (Orvis) Nov 24"
+  },
+  {
+   "color": "purple",
+   "date": "2026-11-24",
+   "src": "Whitaker's (Orvis) Nov 24"
+  },
+  {
+   "color": "pink",
+   "date": "2026-11-29",
+   "src": "Whitaker's Nov 29"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-01",
+   "src": "Whitaker's Dec 1"
+  }
+ ],
+ "catskills": [
+  {
+   "date": "2026-11-16",
+   "note": "Not fishing; fish spawning, leave them alone. If going: Clousers, Deceivers, Buggers in black, white, olive #4–6.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler Nov 16",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  },
+  {
+   "date": "2026-11-13",
+   "note": "Upper West a best bet but fish spawning: protect redds, target rainbows; streamers, nymphs, olives and caddis.",
+   "rating": "moderate",
+   "river": "wb",
+   "spawn": true,
+   "src": "Trout Town Flies Nov 13"
+  },
+  {
+   "date": "2026-11-13",
+   "note": "Upper East a best bet; wadeable at Harvard 453 cfs, 43.5°F; streamers, nymphs, olives, caddis.",
+   "rating": "modgood",
+   "river": "eb",
+   "src": "Trout Town Flies Nov 13"
+  },
+  {
+   "date": "2026-11-13",
+   "note": "High (1,430 cfs), tinted, limited wading, 44°F.",
+   "rating": "slowmod",
+   "river": "bk",
+   "src": "Trout Town Flies Nov 13"
+  },
+  {
+   "date": "2026-11-13",
+   "note": "327 cfs, tinted, limited wading, 44°F.",
+   "rating": "slowmod",
+   "river": "wm",
+   "src": "Trout Town Flies Nov 13"
+  },
+  {
+   "date": "2026-11-13",
+   "note": "Bridgeville 238 cfs, 46°F, wadeable.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Trout Town Flies Nov 13"
+  }
+ ]
+}
