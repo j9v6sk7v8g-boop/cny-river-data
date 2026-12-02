@@ -48,41 +48,6 @@
  ],
  "colors": [
   {
-   "color": "chartreuse",
-   "date": "2026-11-24",
-   "src": "Whitaker's (Orvis) Nov 24"
-  },
-  {
-   "color": "peach",
-   "date": "2026-11-24",
-   "src": "Whitaker's (Orvis) Nov 24"
-  },
-  {
-   "color": "cerise",
-   "date": "2026-11-24",
-   "src": "Whitaker's (Orvis) Nov 24"
-  },
-  {
-   "color": "pink",
-   "date": "2026-11-24",
-   "src": "Whitaker's (Orvis) Nov 24"
-  },
-  {
-   "color": "blue",
-   "date": "2026-11-24",
-   "src": "Whitaker's (Orvis) Nov 24"
-  },
-  {
-   "color": "orange",
-   "date": "2026-11-24",
-   "src": "Whitaker's (Orvis) Nov 24"
-  },
-  {
-   "color": "purple",
-   "date": "2026-11-24",
-   "src": "Whitaker's (Orvis) Nov 24"
-  },
-  {
    "color": "pink",
    "date": "2026-11-29",
    "src": "Whitaker's Nov 29"
@@ -94,20 +59,20 @@
   }
  ],
  "conditions": {
-  "crowded": false,
+  "crowded": true,
   "dam_cfs": 185,
-  "date": "2026-12-01",
-  "pineville_cfs": 377,
+  "date": "2026-12-02",
+  "pineville_cfs": 468,
   "water_f": 43,
-  "water_src": "Whitaker's (site banner, Dec 1)"
+  "water_src": "DSR Dec 1 (4:00 PM)"
  },
  "errors": [
-  "DSR: newest report Nov 30 (whole run slow to moderate, density moderate, dam 185, Pineville 377 cfs); no sections, AM/PM, water temp or colors.",
-  "Whitaker's: newest Dec 1 (daily-report-1212; listing page still showed Nov 29); water 43F from site banner; no places named.",
+  "DSR: newest report Dec 1 (whole run moderate, density high, dam 185 cfs projected to 285 cfs from 9 PM Dec 1 through Dec 2, Pineville 468 cfs, 43F); no sections, AM/PM or colors named.",
+  "Whitaker's: newest still Dec 1 (daily-report-1212); water 43F banner; no places or colors named; no Dec 2 report yet.",
   "On The Water: newest Nov 25 Upstate report has no Salmon River section; not used.",
-  "DEC hotline: Nov 20 to Dec 4 (Salmon River flows as of Nov 18); no new rows.",
+  "DEC hotline: Nov 20 to Dec 4 (Salmon River text as of Nov 18, older than 7 days); no new rows.",
   "Paul's Guide Service: newest Nov 23 (older than 7 days); no new rows.",
-  "Dette Flies: newest entry Sept 21 (stale).",
+  "Dette Flies: newest entry could not be confirmed (summaries indicate Sept 21; stale).",
   "Beaverkill weekly: newest Oct 4 (stale).",
   "West Branch Angler (Orvis): last updated Nov 16 (outside 10-day window).",
   "Trout Town Flies / Catskills searches: no reports dated within 10 days found."
@@ -175,6 +140,33 @@
    "src": "Whitaker's Dec 1",
    "stretch": "flyzones",
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1212"
+  },
+  {
+   "date": "2026-12-01",
+   "density": "high",
+   "note": "Whole DSR moderate for steelhead; visibility cleared a lot from prior day; dam release rising to 285 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 1 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/01/116501/"
+  },
+  {
+   "date": "2026-12-01",
+   "density": "high",
+   "note": "Whole DSR moderate for steelhead; visibility cleared a lot from prior day; dam release rising to 285 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 1 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/01/116501/"
+  },
+  {
+   "date": "2026-12-01",
+   "density": "high",
+   "note": "Whole DSR moderate for steelhead; visibility cleared a lot from prior day; dam release rising to 285 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 1 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/01/116501/"
   },
   {
    "date": "2026-11-30",
@@ -677,97 +669,7 @@
    "src": "DSR Nov 22 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/22/116046/"
-  },
-  {
-   "date": "2026-11-21",
-   "note": "Another good day in low water; steelhead scattered top to bottom, best early and late; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 21",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1208"
-  },
-  {
-   "date": "2026-11-21",
-   "note": "Another good day in low water; steelhead scattered top to bottom, best early and late; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 21",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1208"
-  },
-  {
-   "date": "2026-11-21",
-   "note": "Another good day in low water; steelhead scattered top to bottom, best early and late; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 21",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1208"
-  },
-  {
-   "date": "2026-11-21",
-   "note": "Another good day in low water; steelhead scattered top to bottom, best early and late; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 21",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1208"
-  },
-  {
-   "date": "2026-11-21",
-   "note": "Another good day in low water; steelhead scattered top to bottom, best early and late; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 21",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1208"
-  },
-  {
-   "date": "2026-11-21",
-   "density": "high",
-   "note": "Slow to moderate across the run; steelhead mainly, most action still in the middle portion.",
-   "rating": "slowmod",
-   "src": "DSR Nov 21 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-11-21",
-   "note": "Another good day in low water; steelhead scattered top to bottom, best early and late; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 21",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1208"
-  },
-  {
-   "date": "2026-11-21",
-   "density": "high",
-   "note": "Slow to moderate across the run; steelhead mainly, most action still in the middle portion.",
-   "rating": "slowmod",
-   "src": "DSR Nov 21 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-11-21",
-   "note": "Another good day in low water; steelhead scattered top to bottom, best early and late; pressure up.",
-   "rating": "good",
-   "scope": "river",
-   "src": "Whitaker's Nov 21",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1208"
-  },
-  {
-   "date": "2026-11-21",
-   "density": "high",
-   "note": "Slow to moderate across the run; steelhead mainly, most action still in the middle portion.",
-   "rating": "slowmod",
-   "src": "DSR Nov 21 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/"
   }
  ],
- "updated": "2026-12-01 19:47 ET"
+ "updated": "2026-12-02 12:47 ET"
 }
