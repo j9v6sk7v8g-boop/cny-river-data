@@ -99,11 +99,11 @@
   "date": "2026-12-01",
   "pineville_cfs": 377,
   "water_f": 43,
-  "water_src": "Whitaker's (page header, Dec 1)"
+  "water_src": "Whitaker's (site banner, Dec 1)"
  },
  "errors": [
   "DSR: newest report Nov 30 (whole run slow to moderate, density moderate, dam 185, Pineville 377 cfs); no sections, AM/PM, water temp or colors.",
-  "Whitaker's: newest Dec 1 (daily-report-1212; listing page still showed Nov 29); water 43F from page header; no places named.",
+  "Whitaker's: newest Dec 1 (daily-report-1212; listing page still showed Nov 29); water 43F from site banner; no places named.",
   "On The Water: newest Nov 25 Upstate report has no Salmon River section; not used.",
   "DEC hotline: Nov 20 to Dec 4 (Salmon River flows as of Nov 18); no new rows.",
   "Paul's Guide Service: newest Nov 23 (older than 7 days); no new rows.",
@@ -769,5 +769,5 @@
    "url": "https://douglastonsalmonrun.com/"
   }
  ],
- "updated": "2026-12-01 12:47 ET"
+ "updated": "2026-12-01 19:47 ET"
 }
