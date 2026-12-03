@@ -1,6 +1,15 @@
 {
  "catskills": [
   {
+   "date": "2026-12-02",
+   "note": "Shop says not fishing; trout spawning, leave them alone. 28° water. Streamers listed: Clousers, Deceivers, Buggers in black/white/olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 2",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  },
+  {
    "date": "2026-11-16",
    "note": "Not fishing; fish spawning, leave them alone. If going: Clousers, Deceivers, Buggers in black, white, olive #4–6.",
    "rating": "slow",
@@ -67,20 +76,18 @@
   "water_src": "DSR Dec 1 (4:00 PM)"
  },
  "errors": [
-  "DSR: newest report Dec 1 (whole run moderate, density high, dam 185 cfs projected to 285 cfs from 9 PM Dec 1 through Dec 2, Pineville 468 cfs, 43F); no sections, AM/PM or colors named.",
-  "Whitaker's: newest still Dec 1 (daily-report-1212); water 43F banner; no places or colors named; no Dec 2 report yet.",
-  "On The Water: newest Nov 25 Upstate report has no Salmon River section; not used.",
-  "DEC hotline: Nov 20 to Dec 4 (Salmon River text as of Nov 18, older than 7 days); no new rows.",
-  "Paul's Guide Service: newest Nov 23 (older than 7 days); no new rows.",
-  "Dette Flies: newest entry could not be confirmed (summaries indicate Sept 21; stale).",
+  "On The Water Nov 25: upstate report does not mention the Salmon River.",
+  "DEC hotline: report Nov 20–Dec 4 (flows as of Nov 18) older than 7 days; not used.",
+  "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
+  "DSR Dec 1: no AM/PM label, sections, or colors given.",
+  "Dette Flies: newest readable entry Sept 21 (stale).",
   "Beaverkill weekly: newest Oct 4 (stale).",
-  "West Branch Angler (Orvis): last updated Nov 16 (outside 10-day window).",
   "Trout Town Flies / Catskills searches: no reports dated within 10 days found."
  ],
  "reports": [
   {
    "date": "2026-12-01",
-   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead scattered top to bottom, mostly pocket and transition water; mixed results depending on location.",
    "rating": "moderate",
    "scope": "river",
    "src": "Whitaker's Dec 1",
@@ -89,7 +96,7 @@
   },
   {
    "date": "2026-12-01",
-   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead scattered top to bottom, mostly pocket and transition water; mixed results depending on location.",
    "rating": "moderate",
    "scope": "river",
    "src": "Whitaker's Dec 1",
@@ -98,7 +105,7 @@
   },
   {
    "date": "2026-12-01",
-   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead scattered top to bottom, mostly pocket and transition water; mixed results depending on location.",
    "rating": "moderate",
    "scope": "river",
    "src": "Whitaker's Dec 1",
@@ -107,7 +114,7 @@
   },
   {
    "date": "2026-12-01",
-   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead scattered top to bottom, mostly pocket and transition water; mixed results depending on location.",
    "rating": "moderate",
    "scope": "river",
    "src": "Whitaker's Dec 1",
@@ -116,7 +123,7 @@
   },
   {
    "date": "2026-12-01",
-   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead scattered top to bottom, mostly pocket and transition water; mixed results depending on location.",
    "rating": "moderate",
    "scope": "river",
    "src": "Whitaker's Dec 1",
@@ -125,7 +132,7 @@
   },
   {
    "date": "2026-12-01",
-   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead scattered top to bottom, mostly pocket and transition water; mixed results depending on location.",
    "rating": "moderate",
    "scope": "river",
    "src": "Whitaker's Dec 1",
@@ -134,7 +141,7 @@
   },
   {
    "date": "2026-12-01",
-   "note": "Mixed results depending on location; steelhead scattered top to bottom in pocket and transition water; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead scattered top to bottom, mostly pocket and transition water; mixed results depending on location.",
    "rating": "moderate",
    "scope": "river",
    "src": "Whitaker's Dec 1",
@@ -144,29 +151,29 @@
   {
    "date": "2026-12-01",
    "density": "high",
-   "note": "Whole DSR moderate for steelhead; visibility cleared a lot from prior day; dam release rising to 285 cfs.",
+   "note": "Moderate steelhead success across DSR, high angler numbers; clarity much improved; 43°F, Pineville 468 cfs.",
    "rating": "moderate",
    "src": "DSR Dec 1 (whole DSR)",
    "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/01/116501/"
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-12-01",
    "density": "high",
-   "note": "Whole DSR moderate for steelhead; visibility cleared a lot from prior day; dam release rising to 285 cfs.",
+   "note": "Moderate steelhead success across DSR, high angler numbers; clarity much improved; 43°F, Pineville 468 cfs.",
    "rating": "moderate",
    "src": "DSR Dec 1 (whole DSR)",
    "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/01/116501/"
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-12-01",
    "density": "high",
-   "note": "Whole DSR moderate for steelhead; visibility cleared a lot from prior day; dam release rising to 285 cfs.",
+   "note": "Moderate steelhead success across DSR, high angler numbers; clarity much improved; 43°F, Pineville 468 cfs.",
    "rating": "moderate",
    "src": "DSR Dec 1 (whole DSR)",
    "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/01/116501/"
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-11-30",
@@ -671,5 +678,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/22/116046/"
   }
  ],
- "updated": "2026-12-02 12:47 ET"
+ "updated": "2026-12-02 19:48 ET"
 }
