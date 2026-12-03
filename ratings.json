@@ -69,22 +69,50 @@
  ],
  "conditions": {
   "crowded": true,
-  "dam_cfs": 185,
-  "date": "2026-12-02",
-  "pineville_cfs": 468,
+  "dam_cfs": 285,
+  "date": "2026-12-03",
+  "pineville_cfs": 445,
   "water_f": 43,
-  "water_src": "DSR Dec 1 (4:00 PM)"
+  "water_src": "DSR Dec 2 (4:00 PM)"
  },
  "errors": [
-  "On The Water Nov 25: upstate report does not mention the Salmon River.",
-  "DEC hotline: report Nov 20–Dec 4 (flows as of Nov 18) older than 7 days; not used.",
+  "Whitaker's: newest report Dec 1 (already recorded); no Dec 2–3 report.",
+  "On The Water: newest upstate report Nov 25, no Salmon River section; not used.",
+  "DEC hotline: report Nov 20–Dec 4 (Salmon River flows as of Nov 18) older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
-  "DSR Dec 1: no AM/PM label, sections, or colors given.",
+  "DSR Dec 2: no AM/PM label, sections, or colors given; Pineville 445 cfs in post vs 434 in sidebar.",
   "Dette Flies: newest readable entry Sept 21 (stale).",
   "Beaverkill weekly: newest Oct 4 (stale).",
   "Trout Town Flies / Catskills searches: no reports dated within 10 days found."
  ],
  "reports": [
+  {
+   "date": "2026-12-02",
+   "density": "high",
+   "note": "Slow success throughout the run; high angler numbers; good clarity, slightly cloudy; dam 285 cfs, 43°F.",
+   "rating": "slow",
+   "src": "DSR Dec 2 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/02/116524/"
+  },
+  {
+   "date": "2026-12-02",
+   "density": "high",
+   "note": "Slow success throughout the run; high angler numbers; good clarity, slightly cloudy; dam 285 cfs, 43°F.",
+   "rating": "slow",
+   "src": "DSR Dec 2 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/02/116524/"
+  },
+  {
+   "date": "2026-12-02",
+   "density": "high",
+   "note": "Slow success throughout the run; high angler numbers; good clarity, slightly cloudy; dam 285 cfs, 43°F.",
+   "rating": "slow",
+   "src": "DSR Dec 2 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/02/116524/"
+  },
   {
    "date": "2026-12-01",
    "note": "Steelhead scattered top to bottom, mostly pocket and transition water; mixed results depending on location.",
@@ -649,34 +677,7 @@
    "src": "DSR Nov 23 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/23/116111/"
-  },
-  {
-   "date": "2026-11-22",
-   "density": "high",
-   "note": "Moderate steelhead success, most productive mid-run; high angler density; 45°F, Pineville 236 cfs.",
-   "rating": "moderate",
-   "src": "DSR Nov 22 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/22/116046/"
-  },
-  {
-   "date": "2026-11-22",
-   "density": "high",
-   "note": "Moderate steelhead success, most productive mid-run; high angler density; 45°F, Pineville 236 cfs.",
-   "rating": "moderate",
-   "src": "DSR Nov 22 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/22/116046/"
-  },
-  {
-   "date": "2026-11-22",
-   "density": "high",
-   "note": "Moderate steelhead success, most productive mid-run; high angler density; 45°F, Pineville 236 cfs.",
-   "rating": "moderate",
-   "src": "DSR Nov 22 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/22/116046/"
   }
  ],
- "updated": "2026-12-02 19:48 ET"
+ "updated": "2026-12-03 12:47 ET"
 }
