@@ -26,13 +26,103 @@
    "src": "DSR Dec 2 (whole DSR)",
    "stretch": "dsrUpper",
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/02/116524/"
+  },
+  {
+   "date": "2026-12-03",
+   "density": "moderate",
+   "note": "Slow to moderate steelhead success throughout the run; moderate angler numbers; dam 285 cfs, Pineville 434 cfs.",
+   "rating": "slowmod",
+   "src": "DSR Dec 3 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/03/116563/"
+  },
+  {
+   "date": "2026-12-03",
+   "density": "moderate",
+   "note": "Slow to moderate steelhead success throughout the run; moderate angler numbers; dam 285 cfs, Pineville 434 cfs.",
+   "rating": "slowmod",
+   "src": "DSR Dec 3 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/03/116563/"
+  },
+  {
+   "date": "2026-12-03",
+   "density": "moderate",
+   "note": "Slow to moderate steelhead success throughout the run; moderate angler numbers; dam 285 cfs, Pineville 434 cfs.",
+   "rating": "slowmod",
+   "src": "DSR Dec 3 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/03/116563/"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 3",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1213"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 3",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1213"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 3",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1213"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 3",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1213"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 3",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1213"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 3",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1213"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 3",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1213"
   }
  ],
  "conditions": {
-  "crowded": true,
+  "crowded": false,
   "dam_cfs": 285,
   "date": "2026-12-03",
-  "pineville_cfs": 445,
+  "pineville_cfs": 434,
   "water_f": 43,
   "water_src": "DSR Dec 2 (4:00 PM)"
  },
@@ -46,6 +136,11 @@
    "color": "pink",
    "date": "2026-12-01",
    "src": "Whitaker's Dec 1"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-03",
+   "src": "Whitaker's Dec 3"
   }
  ],
  "catskills": [
