@@ -78,23 +78,23 @@
   "date": "2026-12-04",
   "pineville_cfs": 434,
   "water_f": 43,
-  "water_src": "DSR Dec 2 (4:00 PM)"
+  "water_src": "Whitaker's Dec 3 (page header)"
  },
  "errors": [
-  "DSR: no Dec 4 report yet; Dec 3 report gives no water temperature, AM/PM label, sections or colors; water temp kept from DSR Dec 2.",
-  "Whitaker's: no Dec 4 report; newest Dec 3 already recorded, no colors named.",
-  "On The Water: newest upstate report Nov 25 has no Salmon River section; not used.",
+  "DSR: no Dec 4 report yet; Dec 3 report (newest) gives no water temperature, AM/PM label, sections or colors.",
+  "Whitaker's: no Dec 4 report; newest Dec 3 already recorded.",
+  "On The Water: newest upstate report Nov 25 (stale) and has no Salmon River section; not used.",
   "DEC hotline: Nov 20–Dec 4 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
   "Dette Flies: newest readable entry Sept 21 (stale).",
   "Beaverkill weekly: newest Oct 4 (stale).",
-  "West Branch Angler (Orvis): Dec 2 update already recorded; no newer update.",
+  "West Branch Angler (Orvis): page shows no update newer than the Dec 2 row already recorded.",
   "Trout Town Flies / Catskills searches: no reports dated within 10 days found."
  ],
  "reports": [
   {
    "date": "2026-12-03",
-   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead spread top to bottom, holding in pocket and transition water; swung streamers, nymphs, eggs and beads producing.",
    "rating": "scattered",
    "scope": "river",
    "src": "Whitaker's Dec 3",
@@ -103,7 +103,7 @@
   },
   {
    "date": "2026-12-03",
-   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead spread top to bottom, holding in pocket and transition water; swung streamers, nymphs, eggs and beads producing.",
    "rating": "scattered",
    "scope": "river",
    "src": "Whitaker's Dec 3",
@@ -112,7 +112,7 @@
   },
   {
    "date": "2026-12-03",
-   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead spread top to bottom, holding in pocket and transition water; swung streamers, nymphs, eggs and beads producing.",
    "rating": "scattered",
    "scope": "river",
    "src": "Whitaker's Dec 3",
@@ -121,7 +121,7 @@
   },
   {
    "date": "2026-12-03",
-   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead spread top to bottom, holding in pocket and transition water; swung streamers, nymphs, eggs and beads producing.",
    "rating": "scattered",
    "scope": "river",
    "src": "Whitaker's Dec 3",
@@ -130,7 +130,7 @@
   },
   {
    "date": "2026-12-03",
-   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead spread top to bottom, holding in pocket and transition water; swung streamers, nymphs, eggs and beads producing.",
    "rating": "scattered",
    "scope": "river",
    "src": "Whitaker's Dec 3",
@@ -139,7 +139,7 @@
   },
   {
    "date": "2026-12-03",
-   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead spread top to bottom, holding in pocket and transition water; swung streamers, nymphs, eggs and beads producing.",
    "rating": "scattered",
    "scope": "river",
    "src": "Whitaker's Dec 3",
@@ -148,7 +148,7 @@
   },
   {
    "date": "2026-12-03",
-   "note": "Release up to 285 cfs; steelhead scattered top to bottom in pockets and transitions; eggs, beads, pink worms, streamers producing.",
+   "note": "Steelhead spread top to bottom, holding in pocket and transition water; swung streamers, nymphs, eggs and beads producing.",
    "rating": "scattered",
    "scope": "river",
    "src": "Whitaker's Dec 3",
@@ -158,29 +158,29 @@
   {
    "date": "2026-12-03",
    "density": "moderate",
-   "note": "Slow to moderate steelhead success throughout the run; moderate angler numbers; dam 285 cfs, Pineville 434 cfs.",
+   "note": "Slow to moderate steelhead action across the whole run; release 285 cfs, Pineville 434 cfs.",
    "rating": "slowmod",
    "src": "DSR Dec 3 (whole DSR)",
    "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/03/116563/"
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-12-03",
    "density": "moderate",
-   "note": "Slow to moderate steelhead success throughout the run; moderate angler numbers; dam 285 cfs, Pineville 434 cfs.",
+   "note": "Slow to moderate steelhead action across the whole run; release 285 cfs, Pineville 434 cfs.",
    "rating": "slowmod",
    "src": "DSR Dec 3 (whole DSR)",
    "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/03/116563/"
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-12-03",
    "density": "moderate",
-   "note": "Slow to moderate steelhead success throughout the run; moderate angler numbers; dam 285 cfs, Pineville 434 cfs.",
+   "note": "Slow to moderate steelhead action across the whole run; release 285 cfs, Pineville 434 cfs.",
    "rating": "slowmod",
    "src": "DSR Dec 3 (whole DSR)",
    "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/03/116563/"
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-12-02",
@@ -622,5 +622,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-04 12:47 ET"
+ "updated": "2026-12-04 19:47 ET"
 }
