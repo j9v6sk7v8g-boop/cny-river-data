@@ -1,0 +1,144 @@
+{
+ "reports": [
+  {
+   "date": "2026-12-04",
+   "density": "moderate",
+   "note": "Slow steelhead action across the whole run; moderate angler numbers; release 335 cfs, Pineville 462 cfs.",
+   "rating": "slow",
+   "src": "DSR Dec 4 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-04",
+   "density": "moderate",
+   "note": "Slow steelhead action across the whole run; moderate angler numbers; release 335 cfs, Pineville 462 cfs.",
+   "rating": "slow",
+   "src": "DSR Dec 4 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-04",
+   "density": "moderate",
+   "note": "Slow steelhead action across the whole run; moderate angler numbers; release 335 cfs, Pineville 462 cfs.",
+   "rating": "slow",
+   "src": "DSR Dec 4 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Dec 4",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1214"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Dec 4",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1214"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Dec 4",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1214"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Dec 4",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1214"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Dec 4",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1214"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Dec 4",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1214"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "good",
+   "scope": "river",
+   "src": "Whitaker's Dec 4",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1214"
+  }
+ ],
+ "conditions": {
+  "crowded": false,
+  "dam_cfs": 335,
+  "date": "2026-12-05",
+  "pineville_cfs": 462,
+  "water_f": 43,
+  "water_src": "Whitaker's Dec 4 (page header)"
+ },
+ "colors": [
+  {
+   "color": "pink",
+   "date": "2026-11-29",
+   "src": "Whitaker's Nov 29"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-01",
+   "src": "Whitaker's Dec 1"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-03",
+   "src": "Whitaker's Dec 3"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-04",
+   "src": "Whitaker's Dec 4"
+  }
+ ],
+ "catskills": [
+  {
+   "date": "2026-12-02",
+   "note": "Shop says not fishing; trout spawning, leave them alone. 28° water. Streamers listed: Clousers, Deceivers, Buggers in black/white/olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 2",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  },
+  {
+   "date": "2026-11-16",
+   "note": "Not fishing; fish spawning, leave them alone. If going: Clousers, Deceivers, Buggers in black, white, olive #4–6.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler Nov 16",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  }
+ ]
+}
