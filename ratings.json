@@ -89,24 +89,51 @@
  "conditions": {
   "crowded": false,
   "dam_cfs": 335,
-  "date": "2026-12-05",
-  "pineville_cfs": 462,
+  "date": "2026-12-06",
+  "pineville_cfs": 485,
   "water_f": 43,
   "water_src": "Whitaker's Dec 4 (page header)"
  },
  "errors": [
-  "DSR: Dec 4 report (newest) gives whole-run words only; no sections, AM/PM label, water temperature or colors. Pineville 462 cfs is DSR's 4 PM Dec 4 reading.",
-  "Whitaker's: Dec 4 report (newest) names no specific places; water temp 43F is from the page header, not the post.",
-  "On The Water: Dec 3 Salmon River section gives no fishing-quality words (only that flows rose); colors recorded, no rating rows.",
+  "DSR: Dec 5 report (newest) gives whole-run words only; no sections, AM/PM label, water temperature or colors. Pineville 485 cfs is DSR's 4 PM Dec 5 reading.",
+  "Whitaker's: newest report is Dec 4, already recorded and older than 1 day; no new rows. Water temp 43F is from the page header, not the post.",
+  "On The Water: Dec 3 report's only quality word is about Oswego County as a whole, not the Salmon River; colors recorded, no rating rows.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
-  "Dette Flies: newest entry found dated Sep 21 (page fetch truncated); stale, not used.",
+  "Dette Flies: newest entry found dated Sep 21 (page only partly read); stale, not used.",
   "Beaverkill weekly: newest Oct 4 (stale).",
   "West Branch Angler (Orvis): no update newer than the Dec 2 row already recorded.",
-  "Trout Town Flies / Catskills searches: no reports dated within 10 days found."
+  "Trout Town Flies / Catskills searches: no Catskills reports dated within 10 days found."
  ],
  "reports": [
   {
+   "date": "2026-12-05",
+   "density": "moderate",
+   "note": "Moderate success throughout the run; steelhead plus one Atlantic; dam 335 cfs, Pineville 485 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 5 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/05/116634/"
+  },
+  {
+   "date": "2026-12-05",
+   "density": "moderate",
+   "note": "Moderate success throughout the run; steelhead plus one Atlantic; dam 335 cfs, Pineville 485 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 5 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/05/116634/"
+  },
+  {
+   "date": "2026-12-05",
+   "density": "moderate",
+   "note": "Moderate success throughout the run; steelhead plus one Atlantic; dam 335 cfs, Pineville 485 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 5 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/05/116634/"
+  },
+  {
    "date": "2026-12-04",
    "density": "moderate",
    "note": "Slow throughout the run; steelhead only species reported; dam 335 cfs.",
@@ -600,41 +627,7 @@
    "src": "DSR Nov 26 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/26/116259/"
-  },
-  {
-   "date": "2026-11-25",
-   "note": "",
-   "rating": "moderate",
-   "src": "angler intel Nov 25",
-   "stretch": "upper"
-  },
-  {
-   "date": "2026-11-25",
-   "density": "moderate",
-   "note": "Slow all day; steelhead only; low flows, 232 cfs at Pineville; angler limit 50.",
-   "rating": "slow",
-   "src": "DSR Nov 25 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/25/116223/"
-  },
-  {
-   "date": "2026-11-25",
-   "density": "moderate",
-   "note": "Slow all day; steelhead only; low flows, 232 cfs at Pineville; angler limit 50.",
-   "rating": "slow",
-   "src": "DSR Nov 25 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/25/116223/"
-  },
-  {
-   "date": "2026-11-25",
-   "density": "moderate",
-   "note": "Slow all day; steelhead only; low flows, 232 cfs at Pineville; angler limit 50.",
-   "rating": "slow",
-   "src": "DSR Nov 25 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/25/116223/"
   }
  ],
- "updated": "2026-12-05 19:47 ET"
+ "updated": "2026-12-06 12:48 ET"
 }
