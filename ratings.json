@@ -39,6 +39,51 @@
    "color": "pink",
    "date": "2026-12-04",
    "src": "Whitaker's Dec 4"
+  },
+  {
+   "color": "tangerine",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "white",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "blue",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "purple",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "peach",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "cheese",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "cream",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "chartreuse",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
   }
  ],
  "conditions": {
@@ -50,12 +95,12 @@
   "water_src": "Whitaker's Dec 4 (page header)"
  },
  "errors": [
-  "DSR: Dec 4 report (newest) gives whole-run words only; no sections, AM/PM label, water temperature or colors.",
-  "Whitaker's: Dec 4 report names no specific places; water temp 43F is from the page header, not the post.",
-  "On The Water: newest upstate report Nov 25 (stale) and has no Salmon River section; not used.",
-  "DEC hotline: Nov 20–Dec 4 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
+  "DSR: Dec 4 report (newest) gives whole-run words only; no sections, AM/PM label, water temperature or colors. Pineville 462 cfs is DSR's 4 PM Dec 4 reading.",
+  "Whitaker's: Dec 4 report (newest) names no specific places; water temp 43F is from the page header, not the post.",
+  "On The Water: Dec 3 Salmon River section gives no fishing-quality words (only that flows rose); colors recorded, no rating rows.",
+  "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
-  "Dette Flies: newest entry date could not be confirmed (no current dated entry found); not used.",
+  "Dette Flies: newest entry found dated Sep 21 (page fetch truncated); stale, not used.",
   "Beaverkill weekly: newest Oct 4 (stale).",
   "West Branch Angler (Orvis): no update newer than the Dec 2 row already recorded.",
   "Trout Town Flies / Catskills searches: no reports dated within 10 days found."
@@ -64,7 +109,7 @@
   {
    "date": "2026-12-04",
    "density": "moderate",
-   "note": "Slow steelhead action across the whole run; moderate angler numbers; release 335 cfs, Pineville 462 cfs.",
+   "note": "Slow throughout the run; steelhead only species reported; dam 335 cfs.",
    "rating": "slow",
    "src": "DSR Dec 4 (whole DSR)",
    "stretch": "dsrLower",
@@ -73,7 +118,7 @@
   {
    "date": "2026-12-04",
    "density": "moderate",
-   "note": "Slow steelhead action across the whole run; moderate angler numbers; release 335 cfs, Pineville 462 cfs.",
+   "note": "Slow throughout the run; steelhead only species reported; dam 335 cfs.",
    "rating": "slow",
    "src": "DSR Dec 4 (whole DSR)",
    "stretch": "dsrMid",
@@ -82,7 +127,7 @@
   {
    "date": "2026-12-04",
    "density": "moderate",
-   "note": "Slow steelhead action across the whole run; moderate angler numbers; release 335 cfs, Pineville 462 cfs.",
+   "note": "Slow throughout the run; steelhead only species reported; dam 335 cfs.",
    "rating": "slow",
    "src": "DSR Dec 4 (whole DSR)",
    "stretch": "dsrUpper",
@@ -90,7 +135,7 @@
   },
   {
    "date": "2026-12-04",
-   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom, holding in pocket and transition water.",
    "rating": "good",
    "scope": "river",
    "src": "Whitaker's Dec 4",
@@ -99,7 +144,7 @@
   },
   {
    "date": "2026-12-04",
-   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom, holding in pocket and transition water.",
    "rating": "good",
    "scope": "river",
    "src": "Whitaker's Dec 4",
@@ -108,7 +153,7 @@
   },
   {
    "date": "2026-12-04",
-   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom, holding in pocket and transition water.",
    "rating": "good",
    "scope": "river",
    "src": "Whitaker's Dec 4",
@@ -117,7 +162,7 @@
   },
   {
    "date": "2026-12-04",
-   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom, holding in pocket and transition water.",
    "rating": "good",
    "scope": "river",
    "src": "Whitaker's Dec 4",
@@ -126,7 +171,7 @@
   },
   {
    "date": "2026-12-04",
-   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom, holding in pocket and transition water.",
    "rating": "good",
    "scope": "river",
    "src": "Whitaker's Dec 4",
@@ -135,7 +180,7 @@
   },
   {
    "date": "2026-12-04",
-   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom, holding in pocket and transition water.",
    "rating": "good",
    "scope": "river",
    "src": "Whitaker's Dec 4",
@@ -144,7 +189,7 @@
   },
   {
    "date": "2026-12-04",
-   "note": "Most anglers reported another good day; steelhead spread top to bottom in pocket and transition water; swung streamers, nymphs, eggs, beads, pink worms.",
+   "note": "Most anglers reported another good day; steelhead spread top to bottom, holding in pocket and transition water.",
    "rating": "good",
    "scope": "river",
    "src": "Whitaker's Dec 4",
@@ -591,5 +636,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/25/116223/"
   }
  ],
- "updated": "2026-12-05 12:47 ET"
+ "updated": "2026-12-05 19:47 ET"
 }
