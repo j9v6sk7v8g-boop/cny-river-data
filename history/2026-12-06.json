@@ -26,17 +26,139 @@
    "src": "DSR Dec 5 (whole DSR)",
    "stretch": "dsrUpper",
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/05/116634/"
+  },
+  {
+   "date": "2026-12-06",
+   "density": "moderate",
+   "note": "Afternoon success moderate; steelhead; very clear water, 44°F; dam 335 cfs, Pineville 473 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 6 PM (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-06",
+   "density": "moderate",
+   "note": "Morning fishing good to moderate; steelhead; very clear water; dam 335 cfs.",
+   "rating": "modgood",
+   "src": "DSR Dec 6 AM (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-06",
+   "density": "moderate",
+   "note": "Afternoon success moderate; steelhead; very clear water, 44°F; dam 335 cfs, Pineville 473 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 6 PM (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-06",
+   "density": "moderate",
+   "note": "Morning fishing good to moderate; steelhead; very clear water; dam 335 cfs.",
+   "rating": "modgood",
+   "src": "DSR Dec 6 AM (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-06",
+   "density": "moderate",
+   "note": "Afternoon success moderate; steelhead; very clear water, 44°F; dam 335 cfs, Pineville 473 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 6 PM (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-06",
+   "density": "moderate",
+   "note": "Morning fishing good to moderate; steelhead; very clear water; dam 335 cfs.",
+   "rating": "modgood",
+   "src": "DSR Dec 6 AM (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 6",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 6",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 6",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 6",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 6",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 6",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 6",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
   }
  ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 335,
   "date": "2026-12-06",
-  "pineville_cfs": 485,
-  "water_f": 43,
-  "water_src": "Whitaker's Dec 4 (page header)"
+  "pineville_cfs": 473,
+  "water_f": 44,
+  "water_src": "DSR Dec 6 (Pineville gauge, 1:15 PM)"
  },
  "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-06",
+   "src": "Whitaker's Dec 6"
+  },
   {
    "color": "pink",
    "date": "2026-11-29",
