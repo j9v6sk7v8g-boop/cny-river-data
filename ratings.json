@@ -27,11 +27,6 @@
   },
   {
    "color": "pink",
-   "date": "2026-11-29",
-   "src": "Whitaker's Nov 29"
-  },
-  {
-   "color": "pink",
    "date": "2026-12-01",
    "src": "Whitaker's Dec 1"
   },
@@ -94,21 +89,21 @@
  "conditions": {
   "crowded": false,
   "dam_cfs": 335,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "pineville_cfs": 473,
   "water_f": 44,
   "water_src": "DSR Dec 6 (Pineville gauge, 1:15 PM)"
  },
  "errors": [
-  "DSR: reports listing was a stored copy ending Dec 5; Dec 6 report read from the homepage. Whole-run words only; no sections, movement or colors.",
-  "Whitaker's: Dec 6 post says steady action but has no mapped quality word; rated scattered. Water temp 43F is from the page header.",
-  "On The Water: Dec 3 report's only quality word is about Oswego County as a whole, not the Salmon River; colors recorded, no rating rows.",
+  "DSR: newest report is Dec 6 (already recorded); no Dec 7 report found. Conditions are from Dec 6.",
+  "Whitaker's: page was a stored copy from the evening of Dec 6; newest post Dec 6 (already recorded), no Dec 7 post seen.",
+  "On The Water: Dec 3 report's quality word covers Oswego County as a whole and the Salmon River text only says steelheading improved; colors recorded, no rating rows.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
   "Dette Flies: newest entry found dated Sep 21 (page only partly read); stale, not used.",
   "Beaverkill weekly: newest Oct 4 (stale).",
   "West Branch Angler (Orvis): no update newer than the Dec 2 row already recorded.",
-  "Trout Town Flies / Catskills searches: no Catskills reports dated within 10 days found."
+  "Trout Town Flies / Catskills searches: no Catskills reports dated within 10 days found in results."
  ],
  "reports": [
   {
@@ -722,34 +717,7 @@
    "src": "DSR Nov 27 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/27/116306/"
-  },
-  {
-   "date": "2026-11-26",
-   "density": "high",
-   "note": "Moderate to good across the run, improved from prior day; heavy angler pressure.",
-   "rating": "modgood",
-   "src": "DSR Nov 26 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/26/116259/"
-  },
-  {
-   "date": "2026-11-26",
-   "density": "high",
-   "note": "Moderate to good across the run, improved from prior day; heavy angler pressure.",
-   "rating": "modgood",
-   "src": "DSR Nov 26 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/26/116259/"
-  },
-  {
-   "date": "2026-11-26",
-   "density": "high",
-   "note": "Moderate to good across the run, improved from prior day; heavy angler pressure.",
-   "rating": "modgood",
-   "src": "DSR Nov 26 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/26/116259/"
   }
  ],
- "updated": "2026-12-06 19:48 ET"
+ "updated": "2026-12-07 12:49 ET"
 }

@@ -1,0 +1,98 @@
+{
+ "reports": [],
+ "conditions": {
+  "crowded": false,
+  "dam_cfs": 335,
+  "date": "2026-12-07",
+  "pineville_cfs": 473,
+  "water_f": 44,
+  "water_src": "DSR Dec 6 (Pineville gauge, 1:15 PM)"
+ },
+ "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-06",
+   "src": "Whitaker's Dec 6"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-01",
+   "src": "Whitaker's Dec 1"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-03",
+   "src": "Whitaker's Dec 3"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-04",
+   "src": "Whitaker's Dec 4"
+  },
+  {
+   "color": "tangerine",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "white",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "blue",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "purple",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "peach",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "cheese",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "cream",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "chartreuse",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  }
+ ],
+ "catskills": [
+  {
+   "date": "2026-12-02",
+   "note": "Shop says not fishing; trout spawning, leave them alone. 28° water. Streamers listed: Clousers, Deceivers, Buggers in black/white/olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 2",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  },
+  {
+   "date": "2026-11-16",
+   "note": "Not fishing; fish spawning, leave them alone. If going: Clousers, Deceivers, Buggers in black, white, olive #4–6.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler Nov 16",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  }
+ ]
+}
