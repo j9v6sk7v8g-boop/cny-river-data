@@ -90,13 +90,13 @@
   "crowded": false,
   "dam_cfs": 335,
   "date": "2026-12-07",
-  "pineville_cfs": 473,
-  "water_f": 44,
-  "water_src": "DSR Dec 6 (Pineville gauge, 1:15 PM)"
+  "pineville_cfs": 520,
+  "water_f": 43,
+  "water_src": "DSR Dec 7 (Pineville gauge, 1:15 PM)"
  },
  "errors": [
-  "DSR: newest report is Dec 6 (already recorded); no Dec 7 report found. Conditions are from Dec 6.",
-  "Whitaker's: page was a stored copy from the evening of Dec 6; newest post Dec 6 (already recorded), no Dec 7 post seen.",
+  "DSR: Dec 7 report gives no angling-success word (heavy winds, low angler density, steelhead caught); conditions updated, no rating rows.",
+  "Whitaker's: page was a stored copy from the evening of Dec 6; newest post Dec 6 (already recorded), no Dec 7 post seen. Orvis Salmon River page is as of Nov 24; not used.",
   "On The Water: Dec 3 report's quality word covers Oswego County as a whole and the Salmon River text only says steelheading improved; colors recorded, no rating rows.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
@@ -719,5 +719,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/27/116306/"
   }
  ],
- "updated": "2026-12-07 12:49 ET"
+ "updated": "2026-12-07 19:49 ET"
 }
