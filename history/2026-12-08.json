@@ -1,0 +1,242 @@
+{
+ "reports": [
+  {
+   "date": "2026-12-08",
+   "note": "Few anglers out Monday had it tough in 50+ mph gusts; steelhead still scattered top to bottom.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "Whitaker's Dec 8",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1217"
+  },
+  {
+   "date": "2026-12-08",
+   "note": "Few anglers out Monday had it tough in 50+ mph gusts; steelhead still scattered top to bottom.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "Whitaker's Dec 8",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1217"
+  },
+  {
+   "date": "2026-12-08",
+   "note": "Few anglers out Monday had it tough in 50+ mph gusts; steelhead still scattered top to bottom.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "Whitaker's Dec 8",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1217"
+  },
+  {
+   "date": "2026-12-08",
+   "note": "Few anglers out Monday had it tough in 50+ mph gusts; steelhead still scattered top to bottom.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "Whitaker's Dec 8",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1217"
+  },
+  {
+   "date": "2026-12-08",
+   "note": "Few anglers out Monday had it tough in 50+ mph gusts; steelhead still scattered top to bottom.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "Whitaker's Dec 8",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1217"
+  },
+  {
+   "date": "2026-12-08",
+   "note": "Few anglers out Monday had it tough in 50+ mph gusts; steelhead still scattered top to bottom.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "Whitaker's Dec 8",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1217"
+  },
+  {
+   "date": "2026-12-08",
+   "note": "Few anglers out Monday had it tough in 50+ mph gusts; steelhead still scattered top to bottom.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "Whitaker's Dec 8",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1217"
+  },
+  {
+   "date": "2026-12-07",
+   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 7",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
+  },
+  {
+   "date": "2026-12-07",
+   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 7",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
+  },
+  {
+   "date": "2026-12-07",
+   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 7",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
+  },
+  {
+   "date": "2026-12-07",
+   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 7",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
+  },
+  {
+   "date": "2026-12-07",
+   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 7",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
+  },
+  {
+   "date": "2026-12-07",
+   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 7",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
+  },
+  {
+   "date": "2026-12-07",
+   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 7",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
+  }
+ ],
+ "conditions": {
+  "crowded": false,
+  "dam_cfs": 335,
+  "date": "2026-12-08",
+  "pineville_cfs": 569,
+  "water_f": 43,
+  "water_src": "DSR Dec 7 (Pineville gauge, 1:15 PM)"
+ },
+ "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-07",
+   "src": "Whitaker's Dec 7"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-08",
+   "src": "Whitaker's Dec 8"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-06",
+   "src": "Whitaker's Dec 6"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-01",
+   "src": "Whitaker's Dec 1"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-03",
+   "src": "Whitaker's Dec 3"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-04",
+   "src": "Whitaker's Dec 4"
+  },
+  {
+   "color": "tangerine",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "white",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "blue",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "purple",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "peach",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "cheese",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "cream",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  },
+  {
+   "color": "chartreuse",
+   "date": "2026-12-03",
+   "src": "On The Water Dec 3"
+  }
+ ],
+ "catskills": [
+  {
+   "date": "2026-12-06",
+   "note": "Trout sluggish but catchable, best midday; 71 cfs, 46.8°F, clear. Zebra Midge, Juju Baetis, BWO emergers, small tungsten nymphs.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Outlook: fish in slow winter lies, midday best; 702 cfs, 45.3°F, clear. Midges, sparse BWOs, small stoneflies; Zebra Midge, Frenchie, sculpins.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Shop says not fishing; trout spawning, leave them alone. 28° water. Streamers listed: Clousers, Deceivers, Buggers in black/white/olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 2",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  }
+ ]
+}
