@@ -29,8 +29,8 @@
  "colors": [
   {
    "color": "pink",
-   "date": "2026-12-07",
-   "src": "Whitaker's Dec 7"
+   "date": "2026-12-09",
+   "src": "Whitaker's Dec 9"
   },
   {
    "color": "pink",
@@ -39,23 +39,23 @@
   },
   {
    "color": "pink",
+   "date": "2026-12-07",
+   "src": "Whitaker's Dec 7"
+  },
+  {
+   "color": "pink",
    "date": "2026-12-06",
    "src": "Whitaker's Dec 6"
   },
   {
    "color": "pink",
-   "date": "2026-12-01",
-   "src": "Whitaker's Dec 1"
+   "date": "2026-12-04",
+   "src": "Whitaker's Dec 4"
   },
   {
    "color": "pink",
    "date": "2026-12-03",
    "src": "Whitaker's Dec 3"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-04",
-   "src": "Whitaker's Dec 4"
   },
   {
    "color": "tangerine",
@@ -105,27 +105,89 @@
  ],
  "conditions": {
   "crowded": false,
-  "dam_cfs": 335,
-  "date": "2026-12-08",
-  "pineville_cfs": 563,
-  "water_f": 41,
-  "water_src": "DSR Dec 8 (2:00 PM)"
+  "dam_cfs": 500,
+  "date": "2026-12-09",
+  "pineville_cfs": 704,
+  "water_f": 43,
+  "water_src": "Whitaker's Dec 9"
  },
  "errors": [
-  "DSR: Dec 8 report gives 335 cfs with a rise to 500 cfs projected for 5 PM; dam_cfs is the reported 335, not the projection.",
-  "DSR: Dec 7 report has no angling-success word (heavy winds, low angler density); no rating rows.",
-  "Whitaker's: Dec 8 rating reflects Monday Dec 7 fishing in a high wind advisory.",
-  "On The Water: Dec 3 report has no Salmon River quality word; colors recorded, no rating rows.",
+  "DSR: newest report Dec 8 (already recorded, PM report); Dec 7 had no angling-success word (heavy winds, low density); no new rows.",
+  "Whitaker's: Dec 9 report has no quality word (fish scattered top to bottom), rated scattered; dam_cfs 500 is the release raised Tuesday evening per Whitaker's; Pineville ~704 cfs that morning.",
+  "On The Water: newest Dec 3, no Salmon River quality word; no new rows.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
   "Dette Flies: newest entry found dated Sep 21 (page only partly read); stale, not used.",
   "Beaverkill weekly: newest Oct 4 (stale).",
-  "West Branch Angler (Orvis): no update newer than the Dec 2 row already recorded.",
-  "Trout Town Flies: no report found in search.",
-  "Fly Fish Food (Beaverkill, Neversink): Dec 6–13 outlook-style reports with no quality word; rated moderate by rule."
+  "West Branch Angler (Orvis): still last updated Dec 2; no new row.",
+  "Trout Town Flies: no report found in search; Catskills search found nothing new dated within 10 days.",
+  "Fly Fish Food (Beaverkill, Neversink): still the Dec 6–13 reports already recorded; no new rows."
  ],
  "reports": [
   {
+   "date": "2026-12-09",
+   "note": "Release raised to 500 cfs; steelhead scattered top to bottom, likely on softer edges and seams; 43°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 9",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1218"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Release raised to 500 cfs; steelhead scattered top to bottom, likely on softer edges and seams; 43°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 9",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1218"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Release raised to 500 cfs; steelhead scattered top to bottom, likely on softer edges and seams; 43°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 9",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1218"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Release raised to 500 cfs; steelhead scattered top to bottom, likely on softer edges and seams; 43°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 9",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1218"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Release raised to 500 cfs; steelhead scattered top to bottom, likely on softer edges and seams; 43°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 9",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1218"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Release raised to 500 cfs; steelhead scattered top to bottom, likely on softer edges and seams; 43°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 9",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1218"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Release raised to 500 cfs; steelhead scattered top to bottom, likely on softer edges and seams; 43°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 9",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1218"
+  },
+  {
    "date": "2026-12-08",
    "density": "moderate",
    "note": "Moderate success, consistent through the day; 41°F; dam 335 cfs, projected 500 at 5 PM; Pineville 563 cfs.",
@@ -835,34 +897,7 @@
    "src": "DSR Nov 29 PM (whole DSR)",
    "stretch": "dsrUpper",
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/29/116378/"
-  },
-  {
-   "date": "2026-11-28",
-   "density": "high",
-   "note": "Whole DSR slow but steady for steelhead; one coho landed; good clarity with slight stain; Pineville 324 cfs.",
-   "rating": "slow",
-   "src": "DSR Nov 28 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-28",
-   "density": "high",
-   "note": "Whole DSR slow but steady for steelhead; one coho landed; good clarity with slight stain; Pineville 324 cfs.",
-   "rating": "slow",
-   "src": "DSR Nov 28 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-28",
-   "density": "high",
-   "note": "Whole DSR slow but steady for steelhead; one coho landed; good clarity with slight stain; Pineville 324 cfs.",
-   "rating": "slow",
-   "src": "DSR Nov 28 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-08 19:47 ET"
+ "updated": "2026-12-09 12:47 ET"
 }
