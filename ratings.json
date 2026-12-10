@@ -107,23 +107,49 @@
   "crowded": false,
   "dam_cfs": 500,
   "date": "2026-12-09",
-  "pineville_cfs": 704,
-  "water_f": 43,
-  "water_src": "Whitaker's Dec 9"
+  "pineville_cfs": 697,
+  "water_f": 41,
+  "water_src": "DSR Dec 9 (3 PM)"
  },
  "errors": [
-  "DSR: newest report Dec 8 (already recorded, PM report); Dec 7 had no angling-success word (heavy winds, low density); no new rows.",
-  "Whitaker's: Dec 9 report has no quality word (fish scattered top to bottom), rated scattered; dam_cfs 500 is the release raised Tuesday evening per Whitaker's; Pineville ~704 cfs that morning.",
-  "On The Water: newest Dec 3, no Salmon River quality word; no new rows.",
+  "DSR: Dec 9 report recorded (moderate, moderate density); Dec 7 had no angling-success word; no section breakdown or colors.",
+  "Whitaker's: newest Dec 9 already recorded; no new report.",
+  "On The Water: API fetch failed (client error); newest known Dec 3 report, no Salmon River quality word.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
-  "Dette Flies: newest entry found dated Sep 21 (page only partly read); stale, not used.",
+  "Dette Flies: newest entry found dated Sep 21; stale, not used.",
   "Beaverkill weekly: newest Oct 4 (stale).",
   "West Branch Angler (Orvis): still last updated Dec 2; no new row.",
-  "Trout Town Flies: no report found in search; Catskills search found nothing new dated within 10 days.",
-  "Fly Fish Food (Beaverkill, Neversink): still the Dec 6–13 reports already recorded; no new rows."
+  "Trout Town Flies / Catskills search: nothing dated within 10 days."
  ],
  "reports": [
+  {
+   "date": "2026-12-09",
+   "density": "moderate",
+   "note": "Moderate success across the run; 41°F at 3 PM; dam release 500 cfs, Pineville 697 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 9 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-09",
+   "density": "moderate",
+   "note": "Moderate success across the run; 41°F at 3 PM; dam release 500 cfs, Pineville 697 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 9 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-09",
+   "density": "moderate",
+   "note": "Moderate success across the run; 41°F at 3 PM; dam release 500 cfs, Pineville 697 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 9 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
   {
    "date": "2026-12-09",
    "note": "Release raised to 500 cfs; steelhead scattered top to bottom, likely on softer edges and seams; 43°F.",
@@ -899,5 +925,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/29/116378/"
   }
  ],
- "updated": "2026-12-09 12:47 ET"
+ "updated": "2026-12-09 19:52 ET"
 }

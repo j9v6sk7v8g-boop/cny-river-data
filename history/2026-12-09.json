@@ -62,15 +62,42 @@
    "src": "Whitaker's Dec 9",
    "stretch": "flyzones",
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1218"
+  },
+  {
+   "date": "2026-12-09",
+   "density": "moderate",
+   "note": "Moderate success across the run; 41°F at 3 PM; dam release 500 cfs, Pineville 697 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 9 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-09",
+   "density": "moderate",
+   "note": "Moderate success across the run; 41°F at 3 PM; dam release 500 cfs, Pineville 697 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 9 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-09",
+   "density": "moderate",
+   "note": "Moderate success across the run; 41°F at 3 PM; dam release 500 cfs, Pineville 697 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 9 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 500,
   "date": "2026-12-09",
-  "pineville_cfs": 704,
-  "water_f": 43,
-  "water_src": "Whitaker's Dec 9"
+  "pineville_cfs": 697,
+  "water_f": 41,
+  "water_src": "DSR Dec 9 (3 PM)"
  },
  "colors": [
   {
