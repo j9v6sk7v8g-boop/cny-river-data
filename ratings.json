@@ -106,15 +106,15 @@
  "conditions": {
   "crowded": false,
   "dam_cfs": 500,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "pineville_cfs": 697,
   "water_f": 41,
   "water_src": "DSR Dec 9 (3 PM)"
  },
  "errors": [
-  "DSR: Dec 9 report recorded (moderate, moderate density); Dec 7 had no angling-success word; no section breakdown or colors.",
+  "DSR: newest report Dec 9, already recorded; Dec 7 had no angling-success word (low density); no section breakdown or colors; no Dec 10 report yet.",
   "Whitaker's: newest Dec 9 already recorded; no new report.",
-  "On The Water: API fetch failed (client error); newest known Dec 3 report, no Salmon River quality word.",
+  "On The Water: API fetch failed (client error); not used.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
   "Dette Flies: newest entry found dated Sep 21; stale, not used.",
@@ -833,97 +833,7 @@
    "src": "DSR Nov 30 (whole DSR)",
    "stretch": "dsrUpper",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-29",
-   "note": "Steelhead scattered top to bottom in pocket and transition water; mixed angler results yesterday; eggs, beads, pink worms producing.",
-   "rating": "moderate",
-   "scope": "river",
-   "src": "Whitaker's Nov 29",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1211"
-  },
-  {
-   "date": "2026-11-29",
-   "note": "Steelhead scattered top to bottom in pocket and transition water; mixed angler results yesterday; eggs, beads, pink worms producing.",
-   "rating": "moderate",
-   "scope": "river",
-   "src": "Whitaker's Nov 29",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1211"
-  },
-  {
-   "date": "2026-11-29",
-   "note": "Steelhead scattered top to bottom in pocket and transition water; mixed angler results yesterday; eggs, beads, pink worms producing.",
-   "rating": "moderate",
-   "scope": "river",
-   "src": "Whitaker's Nov 29",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1211"
-  },
-  {
-   "date": "2026-11-29",
-   "note": "Steelhead scattered top to bottom in pocket and transition water; mixed angler results yesterday; eggs, beads, pink worms producing.",
-   "rating": "moderate",
-   "scope": "river",
-   "src": "Whitaker's Nov 29",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1211"
-  },
-  {
-   "date": "2026-11-29",
-   "note": "Steelhead scattered top to bottom in pocket and transition water; mixed angler results yesterday; eggs, beads, pink worms producing.",
-   "rating": "moderate",
-   "scope": "river",
-   "src": "Whitaker's Nov 29",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1211"
-  },
-  {
-   "date": "2026-11-29",
-   "note": "Steelhead scattered top to bottom in pocket and transition water; mixed angler results yesterday; eggs, beads, pink worms producing.",
-   "rating": "moderate",
-   "scope": "river",
-   "src": "Whitaker's Nov 29",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1211"
-  },
-  {
-   "date": "2026-11-29",
-   "note": "Steelhead scattered top to bottom in pocket and transition water; mixed angler results yesterday; eggs, beads, pink worms producing.",
-   "rating": "moderate",
-   "scope": "river",
-   "src": "Whitaker's Nov 29",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1211"
-  },
-  {
-   "date": "2026-11-29",
-   "density": "high",
-   "note": "Whole DSR slow in the morning, improving toward moderate by afternoon; clarity about 2 ft, clearing midafternoon.",
-   "rating": "slowmod",
-   "src": "DSR Nov 29 PM (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/29/116378/"
-  },
-  {
-   "date": "2026-11-29",
-   "density": "high",
-   "note": "Whole DSR slow in the morning, improving toward moderate by afternoon; clarity about 2 ft, clearing midafternoon.",
-   "rating": "slowmod",
-   "src": "DSR Nov 29 PM (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/29/116378/"
-  },
-  {
-   "date": "2026-11-29",
-   "density": "high",
-   "note": "Whole DSR slow in the morning, improving toward moderate by afternoon; clarity about 2 ft, clearing midafternoon.",
-   "rating": "slowmod",
-   "src": "DSR Nov 29 PM (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/11/29/116378/"
   }
  ],
- "updated": "2026-12-09 19:52 ET"
+ "updated": "2026-12-10 12:52 ET"
 }
