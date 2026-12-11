@@ -1,0 +1,65 @@
+{
+ "reports": [],
+ "conditions": {
+  "crowded": false,
+  "dam_cfs": 500,
+  "date": "2026-12-11",
+  "pineville_cfs": 676,
+  "water_f": 40,
+  "water_src": "DSR Dec 10 (4 PM)"
+ },
+ "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-10",
+   "src": "Whitaker's Dec 10"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-09",
+   "src": "Whitaker's Dec 9"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-08",
+   "src": "Whitaker's Dec 8"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-07",
+   "src": "Whitaker's Dec 7"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-06",
+   "src": "Whitaker's Dec 6"
+  }
+ ],
+ "catskills": [
+  {
+   "date": "2026-12-06",
+   "note": "Trout sluggish but catchable, best midday; 71 cfs, 46.8°F, clear. Zebra Midge, Juju Baetis, BWO emergers, small tungsten nymphs.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Outlook: fish in slow winter lies, midday best; 702 cfs, 45.3°F, clear. Midges, sparse BWOs, small stoneflies; Zebra Midge, Frenchie, sculpins.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Shop says not fishing; trout spawning, leave them alone. 28° water. Streamers listed: Clousers, Deceivers, Buggers in black/white/olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 2",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  }
+ ]
+}

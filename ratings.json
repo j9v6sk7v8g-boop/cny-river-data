@@ -51,77 +51,23 @@
    "color": "pink",
    "date": "2026-12-06",
    "src": "Whitaker's Dec 6"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-04",
-   "src": "Whitaker's Dec 4"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-03",
-   "src": "Whitaker's Dec 3"
-  },
-  {
-   "color": "tangerine",
-   "date": "2026-12-03",
-   "src": "On The Water Dec 3"
-  },
-  {
-   "color": "white",
-   "date": "2026-12-03",
-   "src": "On The Water Dec 3"
-  },
-  {
-   "color": "blue",
-   "date": "2026-12-03",
-   "src": "On The Water Dec 3"
-  },
-  {
-   "color": "purple",
-   "date": "2026-12-03",
-   "src": "On The Water Dec 3"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-03",
-   "src": "On The Water Dec 3"
-  },
-  {
-   "color": "peach",
-   "date": "2026-12-03",
-   "src": "On The Water Dec 3"
-  },
-  {
-   "color": "cheese",
-   "date": "2026-12-03",
-   "src": "On The Water Dec 3"
-  },
-  {
-   "color": "cream",
-   "date": "2026-12-03",
-   "src": "On The Water Dec 3"
-  },
-  {
-   "color": "chartreuse",
-   "date": "2026-12-03",
-   "src": "On The Water Dec 3"
   }
  ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 500,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "pineville_cfs": 676,
   "water_f": 40,
   "water_src": "DSR Dec 10 (4 PM)"
  },
  "errors": [
-  "DSR: Dec 10 report gives whole-run rating only; no section breakdown, fish movement or colors.",
-  "On The Water: newest upstate report Dec 3 has no fishing-quality word for the Salmon River; no rating row (colors already recorded).",
+  "DSR: no Dec 11 report yet; newest is Dec 10 PM (whole-run only, no section breakdown or colors). Dec 7 report gave no success word.",
+  "Whitaker's: no Dec 11 report yet; newest Dec 10 already recorded.",
+  "On The Water: newest upstate report Dec 3, no Salmon River quality word; no new row.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
-  "Dette Flies: newest entry dated Sep 21; stale, not used.",
+  "Dette Flies: newest entry Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
   "West Branch Angler (Orvis): still last updated Dec 2; no new row.",
   "Trout Town Flies / Catskills search: nothing dated within 10 days."
@@ -900,34 +846,7 @@
    "src": "DSR Dec 1 (whole DSR)",
    "stretch": "dsrUpper",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-30",
-   "density": "moderate",
-   "note": "Whole DSR slow to moderate, similar to recent days; steelhead plus a few coho seen; clarity about 2 ft.",
-   "rating": "slowmod",
-   "src": "DSR Nov 30 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-30",
-   "density": "moderate",
-   "note": "Whole DSR slow to moderate, similar to recent days; steelhead plus a few coho seen; clarity about 2 ft.",
-   "rating": "slowmod",
-   "src": "DSR Nov 30 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-11-30",
-   "density": "moderate",
-   "note": "Whole DSR slow to moderate, similar to recent days; steelhead plus a few coho seen; clarity about 2 ft.",
-   "rating": "slowmod",
-   "src": "DSR Nov 30 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-10 19:52 ET"
+ "updated": "2026-12-11 12:52 ET"
 }
