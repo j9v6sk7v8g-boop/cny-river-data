@@ -1,14 +1,110 @@
 {
- "reports": [],
+ "reports": [
+  {
+   "date": "2026-12-10",
+   "density": "low",
+   "note": "Moderate success across the run, low angler numbers; 40°F at 4 PM; dam 500 cfs, Pineville 676 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 10 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-10",
+   "density": "low",
+   "note": "Moderate success across the run, low angler numbers; 40°F at 4 PM; dam 500 cfs, Pineville 676 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 10 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-10",
+   "density": "low",
+   "note": "Moderate success across the run, low angler numbers; 40°F at 4 PM; dam 500 cfs, Pineville 676 cfs.",
+   "rating": "moderate",
+   "src": "DSR Dec 10 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Steelhead scattered top to bottom; at 500 cfs expect them on softer edges and seams; 40°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 10",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1219"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Steelhead scattered top to bottom; at 500 cfs expect them on softer edges and seams; 40°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 10",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1219"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Steelhead scattered top to bottom; at 500 cfs expect them on softer edges and seams; 40°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 10",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1219"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Steelhead scattered top to bottom; at 500 cfs expect them on softer edges and seams; 40°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 10",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1219"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Steelhead scattered top to bottom; at 500 cfs expect them on softer edges and seams; 40°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 10",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1219"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Steelhead scattered top to bottom; at 500 cfs expect them on softer edges and seams; 40°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 10",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1219"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Steelhead scattered top to bottom; at 500 cfs expect them on softer edges and seams; 40°F.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 10",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1219"
+  }
+ ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 500,
   "date": "2026-12-10",
-  "pineville_cfs": 697,
-  "water_f": 41,
-  "water_src": "DSR Dec 9 (3 PM)"
+  "pineville_cfs": 676,
+  "water_f": 40,
+  "water_src": "DSR Dec 10 (4 PM)"
  },
  "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-10",
+   "src": "Whitaker's Dec 10"
+  },
   {
    "color": "pink",
    "date": "2026-12-09",
