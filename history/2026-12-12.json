@@ -1,0 +1,176 @@
+{
+ "reports": [
+  {
+   "date": "2026-12-11",
+   "density": "moderate",
+   "note": "Slow to moderate success across the run, moderate angler numbers; 40°F morning; dam 500 cfs, Pineville 655 cfs.",
+   "rating": "slowmod",
+   "src": "DSR Dec 11 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-11",
+   "density": "moderate",
+   "note": "Slow to moderate success across the run, moderate angler numbers; 40°F morning; dam 500 cfs, Pineville 655 cfs.",
+   "rating": "slowmod",
+   "src": "DSR Dec 11 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-11",
+   "density": "moderate",
+   "note": "Slow to moderate success across the run, moderate angler numbers; 40°F morning; dam 500 cfs, Pineville 655 cfs.",
+   "rating": "slowmod",
+   "src": "DSR Dec 11 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Great steelhead catches from river mouth up to fly zones; fish spread, flows up, temps dropping; natural beads, egg sacs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 10",
+   "stretch": "dsrLower",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-10-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Great steelhead catches from river mouth up to fly zones; fish spread, flows up, temps dropping; natural beads, egg sacs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 10",
+   "stretch": "dsrMid",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-10-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Great steelhead catches from river mouth up to fly zones; fish spread, flows up, temps dropping; natural beads, egg sacs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 10",
+   "stretch": "dsrUpper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-10-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Great steelhead catches from river mouth up to fly zones; fish spread, flows up, temps dropping; natural beads, egg sacs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 10",
+   "stretch": "pulaski",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-10-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Great steelhead catches from river mouth up to fly zones; fish spread, flows up, temps dropping; natural beads, egg sacs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 10",
+   "stretch": "middle",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-10-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Great steelhead catches from river mouth up to fly zones; fish spread, flows up, temps dropping; natural beads, egg sacs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 10",
+   "stretch": "upper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-10-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Great steelhead catches from river mouth up to fly zones; fish spread, flows up, temps dropping; natural beads, egg sacs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 10",
+   "stretch": "flyzones",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-10-2026"
+  }
+ ],
+ "conditions": {
+  "crowded": false,
+  "dam_cfs": 500,
+  "date": "2026-12-12",
+  "pineville_cfs": 655,
+  "water_f": 40,
+  "water_src": "DSR Dec 11 (morning)"
+ },
+ "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-10",
+   "src": "Whitaker's Dec 10"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-09",
+   "src": "Whitaker's Dec 9"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-08",
+   "src": "Whitaker's Dec 8"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-07",
+   "src": "Whitaker's Dec 7"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-06",
+   "src": "Whitaker's Dec 6"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-10",
+   "src": "On The Water Dec 10"
+  },
+  {
+   "color": "chartreuse",
+   "date": "2026-12-10",
+   "src": "On The Water Dec 10"
+  },
+  {
+   "color": "white",
+   "date": "2026-12-10",
+   "src": "On The Water Dec 10"
+  },
+  {
+   "color": "blue",
+   "date": "2026-12-10",
+   "src": "On The Water Dec 10"
+  }
+ ],
+ "catskills": [
+  {
+   "date": "2026-12-06",
+   "note": "Trout sluggish but catchable, best midday; 71 cfs, 46.8°F, clear. Zebra Midge, Juju Baetis, BWO emergers, small tungsten nymphs.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Outlook: fish in slow winter lies, midday best; 702 cfs, 45.3°F, clear. Midges, sparse BWOs, small stoneflies; Zebra Midge, Frenchie, sculpins.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Shop says not fishing; trout spawning, leave them alone. 28° water. Streamers listed: Clousers, Deceivers, Buggers in black/white/olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 2",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  }
+ ]
+}
