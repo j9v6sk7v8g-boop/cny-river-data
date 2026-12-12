@@ -62,7 +62,7 @@
   "water_src": "DSR Dec 10 (4 PM)"
  },
  "errors": [
-  "DSR: no Dec 11 report yet; newest is Dec 10 PM (whole-run only, no section breakdown or colors). Dec 7 report gave no success word.",
+  "DSR: no Dec 11 report yet; newest is Dec 10 PM (whole-run only, already recorded).",
   "Whitaker's: no Dec 11 report yet; newest Dec 10 already recorded.",
   "On The Water: newest upstate report Dec 3, no Salmon River quality word; no new row.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
@@ -848,5 +848,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-11 12:52 ET"
+ "updated": "2026-12-11 19:52 ET"
 }
