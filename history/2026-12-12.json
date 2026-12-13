@@ -89,6 +89,69 @@
    "src": "On The Water Dec 10",
    "stretch": "flyzones",
    "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-10-2026"
+  },
+  {
+   "date": "2026-12-12",
+   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 12",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
+  },
+  {
+   "date": "2026-12-12",
+   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 12",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
+  },
+  {
+   "date": "2026-12-12",
+   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 12",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
+  },
+  {
+   "date": "2026-12-12",
+   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 12",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
+  },
+  {
+   "date": "2026-12-12",
+   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 12",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
+  },
+  {
+   "date": "2026-12-12",
+   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 12",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
+  },
+  {
+   "date": "2026-12-12",
+   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 12",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
   }
  ],
  "conditions": {
@@ -97,9 +160,14 @@
   "date": "2026-12-12",
   "pineville_cfs": 655,
   "water_f": 40,
-  "water_src": "DSR Dec 11 (morning)"
+  "water_src": "DSR Dec 11 (morning); Whitaker's Dec 12 also lists 40°F"
  },
  "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-12",
+   "src": "Whitaker's Dec 12"
+  },
   {
    "color": "pink",
    "date": "2026-12-10",
