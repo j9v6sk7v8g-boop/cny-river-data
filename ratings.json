@@ -54,11 +54,6 @@
   },
   {
    "color": "pink",
-   "date": "2026-12-06",
-   "src": "Whitaker's Dec 6"
-  },
-  {
-   "color": "pink",
    "date": "2026-12-10",
    "src": "On The Water Dec 10"
   },
@@ -81,20 +76,21 @@
  "conditions": {
   "crowded": false,
   "dam_cfs": 500,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "pineville_cfs": 655,
-  "water_f": 40,
-  "water_src": "DSR Dec 11 (morning); Whitaker's Dec 12 also lists 40°F"
+  "water_f": 41,
+  "water_src": "DSR Dec 12 (4 PM)"
  },
  "errors": [
-  "DSR: no Dec 12 report yet; newest is Dec 11 (Dec 8–10 older than D-1, not added again).",
-  "Whitaker's: daily-report index served a stale 2019 copy; Dec 12 report fetched directly (daily-report-1220).",
+  "Whitaker's: daily-report index still serves a stale 2019 copy; daily-report-1221 fetch failed; search found nothing. Orvis fallback shows Whitaker's tip of 12/10 (already recorded); no new row.",
+  "DSR: Dec 12 PM report added; Dec 9–11 already recorded. Dam release scheduled to rise to 750 cfs at 6 PM 12/13.",
+  "On The Water: newest is Dec 10, already recorded; no new row.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
-  "On The Water: newest is Dec 10, already recorded; no new row.",
   "Dette Flies: page shows April 2024 report; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
   "West Branch Angler (Orvis): still last updated Dec 2; no new row.",
+  "Fly Fish Food pages served older stored copies (Apr 2026 / Aug 2025); no new rows.",
   "Trout Town Flies / Catskills search: nothing dated within 10 days."
  ],
  "reports": [
@@ -162,6 +158,33 @@
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
   },
   {
+   "date": "2026-12-12",
+   "density": "moderate",
+   "note": "Moderate success through the day across the run, moderate angler numbers; 41°F at 4 PM; dam 500 cfs, Pineville 655.",
+   "rating": "moderate",
+   "src": "DSR Dec 12 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-12",
+   "density": "moderate",
+   "note": "Moderate success through the day across the run, moderate angler numbers; 41°F at 4 PM; dam 500 cfs, Pineville 655.",
+   "rating": "moderate",
+   "src": "DSR Dec 12 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-12",
+   "density": "moderate",
+   "note": "Moderate success through the day across the run, moderate angler numbers; 41°F at 4 PM; dam 500 cfs, Pineville 655.",
+   "rating": "moderate",
+   "src": "DSR Dec 12 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
    "date": "2026-12-11",
    "density": "moderate",
    "note": "Slow to moderate success across the run, moderate angler numbers; 40°F morning; dam 500 cfs, Pineville 655 cfs.",
@@ -907,34 +930,7 @@
    "src": "DSR Dec 3 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-02",
-   "density": "high",
-   "note": "Slow success throughout the run; high angler numbers; good clarity, slightly cloudy; dam 285 cfs, 43°F.",
-   "rating": "slow",
-   "src": "DSR Dec 2 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/02/116524/"
-  },
-  {
-   "date": "2026-12-02",
-   "density": "high",
-   "note": "Slow success throughout the run; high angler numbers; good clarity, slightly cloudy; dam 285 cfs, 43°F.",
-   "rating": "slow",
-   "src": "DSR Dec 2 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/02/116524/"
-  },
-  {
-   "date": "2026-12-02",
-   "density": "high",
-   "note": "Slow success throughout the run; high angler numbers; good clarity, slightly cloudy; dam 285 cfs, 43°F.",
-   "rating": "slow",
-   "src": "DSR Dec 2 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/02/116524/"
   }
  ],
- "updated": "2026-12-12 19:52 ET"
+ "updated": "2026-12-13 12:52 ET"
 }
