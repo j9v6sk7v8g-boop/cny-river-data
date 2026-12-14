@@ -82,15 +82,14 @@
   "water_src": "DSR Dec 12 (4 PM)"
  },
  "errors": [
-  "Whitaker's: daily-report index still serves a stale 2019 copy; daily-report-1221 fetch failed; search found nothing. Orvis fallback shows Whitaker's tip of 12/10 (already recorded); no new row.",
-  "DSR: Dec 12 PM report added; Dec 9–11 already recorded. Dam release scheduled to rise to 750 cfs at 6 PM 12/13.",
+  "DSR: newest is Dec 12 PM (already recorded); no Dec 13 report yet. Dam release scheduled to rise to 750 cfs at 6 PM 12/13.",
+  "Whitaker's: newest is Dec 12 (already recorded); no new row.",
   "On The Water: newest is Dec 10, already recorded; no new row.",
-  "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
+  "DEC hotline: Nov 20-Dec 11 report's Salmon River text is as of Nov 18, older than 7 days; not used.",
   "Paul's Guide Service: newest Salmon River report Nov 23, older than 7 days; not used.",
-  "Dette Flies: page shows April 2024 report; stale.",
+  "Dette Flies: newest report Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
   "West Branch Angler (Orvis): still last updated Dec 2; no new row.",
-  "Fly Fish Food pages served older stored copies (Apr 2026 / Aug 2025); no new rows.",
   "Trout Town Flies / Catskills search: nothing dated within 10 days."
  ],
  "reports": [
@@ -932,5 +931,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-13 12:52 ET"
+ "updated": "2026-12-13 19:52 ET"
 }
