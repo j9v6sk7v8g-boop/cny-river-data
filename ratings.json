@@ -112,9 +112,9 @@
   "water_src": "Whitaker's Dec 15"
  },
  "errors": [
-  "DSR: newest report Dec 14 (homepage), already recorded; no report for Dec 15 yet.",
-  "Whitaker's: listing page showed Dec 14; Dec 15 report fetched directly (daily-report-1222).",
-  "On The Water: newest is Dec 10, already recorded; no new row.",
+  "DSR: newest report Dec 14, already recorded; no Dec 15 report yet.",
+  "Whitaker's: newest Dec 15, already recorded; no colors named in this fetch.",
+  "On The Water: newest Dec 10, already recorded.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18; not used.",
   "Paul's Guide Service: newest Dec 14, already recorded.",
   "Dette Flies: newest report Sep 21; stale.",
@@ -1024,5 +1024,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/05/116634/"
   }
  ],
- "updated": "2026-12-15 12:52 ET"
+ "updated": "2026-12-15 19:52 ET"
 }
