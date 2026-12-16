@@ -96,30 +96,27 @@
    "color": "pink",
    "date": "2026-12-09",
    "src": "Whitaker's Dec 9"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-08",
-   "src": "Whitaker's Dec 8"
   }
  ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 1500,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "pineville_cfs": 1810,
   "water_f": 42,
   "water_src": "Whitaker's Dec 15"
  },
  "errors": [
-  "DSR: newest report Dec 14, already recorded; no Dec 15 report yet.",
-  "Whitaker's: newest Dec 15, already recorded; no colors named in this fetch.",
+  "DSR: newest report Dec 14 (listing and homepage), already recorded; no Dec 15 or 16 report.",
+  "Whitaker's: newest Dec 15, already recorded; no Dec 16 report.",
+  "Orvis Salmon River: last updated Dec 14, outside 1-day window; not used.",
   "On The Water: newest Dec 10, already recorded.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18; not used.",
   "Paul's Guide Service: newest Dec 14, already recorded.",
   "Dette Flies: newest report Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
   "West Branch Angler (Orvis): last updated Dec 14, already recorded.",
+  "Fly Fish Food Beaverkill/Neversink: newest Dec 13, already recorded.",
   "Trout Town Flies / Catskills search: nothing dated within 10 days found."
  ],
  "reports": [
@@ -995,34 +992,7 @@
    "src": "DSR Dec 6 AM (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-12-05",
-   "density": "moderate",
-   "note": "Moderate success throughout the run; steelhead plus one Atlantic; dam 335 cfs, Pineville 485 cfs.",
-   "rating": "moderate",
-   "src": "DSR Dec 5 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/05/116634/"
-  },
-  {
-   "date": "2026-12-05",
-   "density": "moderate",
-   "note": "Moderate success throughout the run; steelhead plus one Atlantic; dam 335 cfs, Pineville 485 cfs.",
-   "rating": "moderate",
-   "src": "DSR Dec 5 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/05/116634/"
-  },
-  {
-   "date": "2026-12-05",
-   "density": "moderate",
-   "note": "Moderate success throughout the run; steelhead plus one Atlantic; dam 335 cfs, Pineville 485 cfs.",
-   "rating": "moderate",
-   "src": "DSR Dec 5 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/05/116634/"
   }
  ],
- "updated": "2026-12-15 19:52 ET"
+ "updated": "2026-12-16 12:52 ET"
 }
