@@ -54,6 +54,11 @@
  "colors": [
   {
    "color": "pink",
+   "date": "2026-12-17",
+   "src": "Whitaker's Dec 17"
+  },
+  {
+   "color": "pink",
    "date": "2026-12-16",
    "src": "Whitaker's Dec 16"
   },
@@ -96,34 +101,93 @@
    "color": "blue",
    "date": "2026-12-10",
    "src": "On The Water Dec 10"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-09",
-   "src": "Whitaker's Dec 9"
   }
  ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 1500,
-  "date": "2026-12-16",
-  "pineville_cfs": 1800,
-  "water_f": 40,
-  "water_src": "DSR Dec 16 4 PM"
+  "date": "2026-12-17",
+  "pineville_cfs": 1780,
+  "water_f": 39,
+  "water_src": "Whitaker's Dec 17"
  },
  "errors": [
-  "Whitaker's: Dec 16 report read in full.",
-  "Orvis Salmon River fallback not needed.",
+  "DSR: newest report Dec 16 PM, already recorded; no Dec 17 report yet.",
+  "Whitaker's: Dec 17 report read in full (Daily Report 1224).",
   "On The Water: newest Dec 10, already recorded.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18; not used.",
   "Paul's Guide Service: newest Dec 14, already recorded.",
   "Dette Flies: newest report Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
-  "West Branch Angler (Orvis): page now shows Oct content with no new date; Dec 14 row kept.",
+  "West Branch Angler (Orvis): last updated 12/14/26, already recorded.",
+  "Fly Fish Food Beaverkill/Neversink: newest Dec 13, already recorded.",
   "Trout Town Flies / Catskills search: nothing dated within 10 days found."
  ],
  "reports": [
   {
+   "date": "2026-12-17",
+   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 17",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 17",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 17",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 17",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 17",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 17",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 17",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
+  },
+  {
    "date": "2026-12-16",
    "density": "low",
    "note": "Slow success across the run, very few anglers; 40°F at 4 PM; dam 1500 cfs, Pineville 1800.",
@@ -968,124 +1032,7 @@
    "src": "Whitaker's Dec 7",
    "stretch": "dsrLower",
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
-  },
-  {
-   "date": "2026-12-06",
-   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 6",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
-  },
-  {
-   "date": "2026-12-06",
-   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 6",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
-  },
-  {
-   "date": "2026-12-06",
-   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 6",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
-  },
-  {
-   "date": "2026-12-06",
-   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 6",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
-  },
-  {
-   "date": "2026-12-06",
-   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 6",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
-  },
-  {
-   "date": "2026-12-06",
-   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 6",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
-  },
-  {
-   "date": "2026-12-06",
-   "note": "Steelhead spread top to bottom in pocket and transition water; steady action on streamers, nymphs, eggs, beads, pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 6",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1215"
-  },
-  {
-   "date": "2026-12-06",
-   "density": "moderate",
-   "note": "Afternoon success moderate; steelhead; very clear water, 44°F; dam 335 cfs, Pineville 473 cfs.",
-   "rating": "moderate",
-   "src": "DSR Dec 6 PM (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-12-06",
-   "density": "moderate",
-   "note": "Afternoon success moderate; steelhead; very clear water, 44°F; dam 335 cfs, Pineville 473 cfs.",
-   "rating": "moderate",
-   "src": "DSR Dec 6 PM (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-12-06",
-   "density": "moderate",
-   "note": "Afternoon success moderate; steelhead; very clear water, 44°F; dam 335 cfs, Pineville 473 cfs.",
-   "rating": "moderate",
-   "src": "DSR Dec 6 PM (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-12-06",
-   "density": "moderate",
-   "note": "Morning fishing good to moderate; steelhead; very clear water; dam 335 cfs.",
-   "rating": "modgood",
-   "src": "DSR Dec 6 AM (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-12-06",
-   "density": "moderate",
-   "note": "Morning fishing good to moderate; steelhead; very clear water; dam 335 cfs.",
-   "rating": "modgood",
-   "src": "DSR Dec 6 AM (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/"
-  },
-  {
-   "date": "2026-12-06",
-   "density": "moderate",
-   "note": "Morning fishing good to moderate; steelhead; very clear water; dam 335 cfs.",
-   "rating": "modgood",
-   "src": "DSR Dec 6 AM (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/"
   }
  ],
- "updated": "2026-12-16 19:52 ET"
+ "updated": "2026-12-17 12:52 ET"
 }
