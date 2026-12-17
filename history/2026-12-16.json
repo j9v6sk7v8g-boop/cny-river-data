@@ -1,14 +1,110 @@
 {
- "reports": [],
+ "reports": [
+  {
+   "date": "2026-12-16",
+   "density": "low",
+   "note": "Slow success across the run, very few anglers; 40°F at 4 PM; dam 1500 cfs, Pineville 1800.",
+   "rating": "slow",
+   "src": "DSR Dec 16 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-16",
+   "density": "low",
+   "note": "Slow success across the run, very few anglers; 40°F at 4 PM; dam 1500 cfs, Pineville 1800.",
+   "rating": "slow",
+   "src": "DSR Dec 16 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-16",
+   "density": "low",
+   "note": "Slow success across the run, very few anglers; 40°F at 4 PM; dam 1500 cfs, Pineville 1800.",
+   "rating": "slow",
+   "src": "DSR Dec 16 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Release 1500 cfs; steelhead spread top to bottom on softer edges and inside seams; swung streamers, eggs, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 16",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1223"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Release 1500 cfs; steelhead spread top to bottom on softer edges and inside seams; swung streamers, eggs, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 16",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1223"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Release 1500 cfs; steelhead spread top to bottom on softer edges and inside seams; swung streamers, eggs, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 16",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1223"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Release 1500 cfs; steelhead spread top to bottom on softer edges and inside seams; swung streamers, eggs, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 16",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1223"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Release 1500 cfs; steelhead spread top to bottom on softer edges and inside seams; swung streamers, eggs, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 16",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1223"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Release 1500 cfs; steelhead spread top to bottom on softer edges and inside seams; swung streamers, eggs, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 16",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1223"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Release 1500 cfs; steelhead spread top to bottom on softer edges and inside seams; swung streamers, eggs, pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 16",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1223"
+  }
+ ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 1500,
   "date": "2026-12-16",
-  "pineville_cfs": 1810,
-  "water_f": 42,
-  "water_src": "Whitaker's Dec 15"
+  "pineville_cfs": 1800,
+  "water_f": 40,
+  "water_src": "DSR Dec 16 4 PM"
  },
  "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-16",
+   "src": "Whitaker's Dec 16"
+  },
   {
    "color": "pink",
    "date": "2026-12-15",
