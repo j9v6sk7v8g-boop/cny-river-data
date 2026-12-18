@@ -76,46 +76,21 @@
    "color": "pink",
    "date": "2026-12-12",
    "src": "Whitaker's Dec 12"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-10",
-   "src": "Whitaker's Dec 10"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-10",
-   "src": "On The Water Dec 10"
-  },
-  {
-   "color": "chartreuse",
-   "date": "2026-12-10",
-   "src": "On The Water Dec 10"
-  },
-  {
-   "color": "white",
-   "date": "2026-12-10",
-   "src": "On The Water Dec 10"
-  },
-  {
-   "color": "blue",
-   "date": "2026-12-10",
-   "src": "On The Water Dec 10"
   }
  ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 1500,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "pineville_cfs": 1770,
   "water_f": 39,
   "water_src": "DSR Dec 17"
  },
  "errors": [
-  "DSR: Dec 17 report added (whole run, slow, very low density).",
-  "Whitaker's: Dec 17 report (Daily Report 1224) already recorded; no newer post.",
+  "DSR: newest Dec 17, already recorded; no Dec 18 report yet.",
+  "Whitaker's: newest Dec 17 (Daily Report 1224), already recorded.",
   "On The Water: newest Dec 10, already recorded.",
-  "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18; not used.",
+  "DEC hotline: Dec 18–Jan 1 report (Salmon River as of Dec 16) added.",
   "Paul's Guide Service: newest Dec 14, already recorded.",
   "Dette Flies: newest report Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
@@ -304,6 +279,69 @@
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1223"
   },
   {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "dsrLower",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "dsrMid",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "dsrUpper",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "pulaski",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "middle",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "upper",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "flyzones",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
    "date": "2026-12-15",
    "note": "Release up to 1500 cfs after rain; steelhead spread top to bottom, try softer edges and inside seams; pink worms.",
    "rating": "scattered",
@@ -995,70 +1033,7 @@
    "src": "DSR Dec 8 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-07",
-   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 7",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
-  },
-  {
-   "date": "2026-12-07",
-   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 7",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
-  },
-  {
-   "date": "2026-12-07",
-   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 7",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
-  },
-  {
-   "date": "2026-12-07",
-   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 7",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
-  },
-  {
-   "date": "2026-12-07",
-   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 7",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
-  },
-  {
-   "date": "2026-12-07",
-   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 7",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
-  },
-  {
-   "date": "2026-12-07",
-   "note": "Steelhead spread top to bottom in pocket and transition water; streamers, nymphs, eggs, beads, pink worms producing steadily.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 7",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
   }
  ],
- "updated": "2026-12-17 19:52 ET"
+ "updated": "2026-12-18 12:52 ET"
 }

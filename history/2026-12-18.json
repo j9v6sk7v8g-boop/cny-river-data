@@ -1,0 +1,154 @@
+{
+ "reports": [
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "dsrLower",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "dsrMid",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "dsrUpper",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "pulaski",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "middle",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "upper",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "DEC hotline Dec 18–Jan 1",
+   "stretch": "flyzones",
+   "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
+  }
+ ],
+ "conditions": {
+  "crowded": false,
+  "dam_cfs": 1500,
+  "date": "2026-12-18",
+  "pineville_cfs": 1770,
+  "water_f": 39,
+  "water_src": "DSR Dec 17"
+ },
+ "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-17",
+   "src": "Whitaker's Dec 17"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-16",
+   "src": "Whitaker's Dec 16"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-15",
+   "src": "Whitaker's Dec 15"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-14",
+   "src": "Whitaker's Dec 14"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-12",
+   "src": "Whitaker's Dec 12"
+  }
+ ],
+ "catskills": [
+  {
+   "date": "2026-12-14",
+   "note": "Shop says not fishing; trout spawning, leave them undisturbed. Streamers listed: Clousers, Deceivers, Buggers in black, white, olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 14",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Cold, sluggish fish in deep slow lies, short afternoon window; 562 cfs, 38°F. Midges, BWOs, winter stones; Zebra Midge, Juju Baetis, Perdigons.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 13",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Clear, low winter flows push fish to deepest slots and tailouts; rain due Monday. Midges, BWOs, micro caddis; Zebra Midge, Blowtorch, Juju Baetis.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 13",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Trout sluggish but catchable, best midday; 71 cfs, 46.8°F, clear. Zebra Midge, Juju Baetis, BWO emergers, small tungsten nymphs.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Outlook: fish in slow winter lies, midday best; 702 cfs, 45.3°F, clear. Midges, sparse BWOs, small stoneflies; Zebra Midge, Frenchie, sculpins.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Shop says not fishing; trout spawning, leave them alone. 28° water. Streamers listed: Clousers, Deceivers, Buggers in black/white/olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 2",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  }
+ ]
+}
