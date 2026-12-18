@@ -107,20 +107,19 @@
   "crowded": false,
   "dam_cfs": 1500,
   "date": "2026-12-17",
-  "pineville_cfs": 1780,
+  "pineville_cfs": 1770,
   "water_f": 39,
-  "water_src": "Whitaker's Dec 17"
+  "water_src": "DSR Dec 17"
  },
  "errors": [
-  "DSR: newest report Dec 16 PM, already recorded; no Dec 17 report yet.",
-  "Whitaker's: Dec 17 report read in full (Daily Report 1224).",
+  "DSR: Dec 17 report added (whole run, slow, very low density).",
+  "Whitaker's: Dec 17 report (Daily Report 1224) already recorded; no newer post.",
   "On The Water: newest Dec 10, already recorded.",
   "DEC hotline: Nov 20–Dec 11 report's Salmon River text is as of Nov 18; not used.",
   "Paul's Guide Service: newest Dec 14, already recorded.",
   "Dette Flies: newest report Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
   "West Branch Angler (Orvis): last updated 12/14/26, already recorded.",
-  "Fly Fish Food Beaverkill/Neversink: newest Dec 13, already recorded.",
   "Trout Town Flies / Catskills search: nothing dated within 10 days found."
  ],
  "reports": [
@@ -186,6 +185,33 @@
    "src": "Whitaker's Dec 17",
    "stretch": "flyzones",
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
+  },
+  {
+   "date": "2026-12-17",
+   "density": "low",
+   "note": "Slow success across the run, very low angler numbers; about 39°F; dam 1500 cfs, Pineville 1770.",
+   "rating": "slow",
+   "src": "DSR Dec 17 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-17",
+   "density": "low",
+   "note": "Slow success across the run, very low angler numbers; about 39°F; dam 1500 cfs, Pineville 1770.",
+   "rating": "slow",
+   "src": "DSR Dec 17 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-17",
+   "density": "low",
+   "note": "Slow success across the run, very low angler numbers; about 39°F; dam 1500 cfs, Pineville 1770.",
+   "rating": "slow",
+   "src": "DSR Dec 17 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-12-16",
@@ -1034,5 +1060,5 @@
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1216"
   }
  ],
- "updated": "2026-12-17 12:52 ET"
+ "updated": "2026-12-17 19:52 ET"
 }

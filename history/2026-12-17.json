@@ -62,15 +62,42 @@
    "src": "Whitaker's Dec 17",
    "stretch": "flyzones",
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
+  },
+  {
+   "date": "2026-12-17",
+   "density": "low",
+   "note": "Slow success across the run, very low angler numbers; about 39°F; dam 1500 cfs, Pineville 1770.",
+   "rating": "slow",
+   "src": "DSR Dec 17 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-17",
+   "density": "low",
+   "note": "Slow success across the run, very low angler numbers; about 39°F; dam 1500 cfs, Pineville 1770.",
+   "rating": "slow",
+   "src": "DSR Dec 17 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-17",
+   "density": "low",
+   "note": "Slow success across the run, very low angler numbers; about 39°F; dam 1500 cfs, Pineville 1770.",
+   "rating": "slow",
+   "src": "DSR Dec 17 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 1500,
   "date": "2026-12-17",
-  "pineville_cfs": 1780,
+  "pineville_cfs": 1770,
   "water_f": 39,
-  "water_src": "Whitaker's Dec 17"
+  "water_src": "DSR Dec 17"
  },
  "colors": [
   {
