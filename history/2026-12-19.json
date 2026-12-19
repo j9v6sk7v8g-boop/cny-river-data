@@ -1,0 +1,249 @@
+{
+ "reports": [
+  {
+   "date": "2026-12-19",
+   "note": "Release cut to 750 cfs Friday; steelhead spread top to bottom on softer edges, inside seams; 38°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 19",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1225"
+  },
+  {
+   "date": "2026-12-19",
+   "note": "Release cut to 750 cfs Friday; steelhead spread top to bottom on softer edges, inside seams; 38°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 19",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1225"
+  },
+  {
+   "date": "2026-12-19",
+   "note": "Release cut to 750 cfs Friday; steelhead spread top to bottom on softer edges, inside seams; 38°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 19",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1225"
+  },
+  {
+   "date": "2026-12-19",
+   "note": "Release cut to 750 cfs Friday; steelhead spread top to bottom on softer edges, inside seams; 38°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 19",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1225"
+  },
+  {
+   "date": "2026-12-19",
+   "note": "Release cut to 750 cfs Friday; steelhead spread top to bottom on softer edges, inside seams; 38°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 19",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1225"
+  },
+  {
+   "date": "2026-12-19",
+   "note": "Release cut to 750 cfs Friday; steelhead spread top to bottom on softer edges, inside seams; 38°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 19",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1225"
+  },
+  {
+   "date": "2026-12-19",
+   "note": "Release cut to 750 cfs Friday; steelhead spread top to bottom on softer edges, inside seams; 38°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 19",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1225"
+  },
+  {
+   "date": "2026-12-18",
+   "density": "low",
+   "note": "Slow success across the run, very low angler numbers; 39°F at 4 PM; dam 750 cfs, Pineville 1450.",
+   "rating": "slow",
+   "src": "DSR Dec 18 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-18",
+   "density": "low",
+   "note": "Slow success across the run, very low angler numbers; 39°F at 4 PM; dam 750 cfs, Pineville 1450.",
+   "rating": "slow",
+   "src": "DSR Dec 18 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-18",
+   "density": "low",
+   "note": "Slow success across the run, very low angler numbers; 39°F at 4 PM; dam 750 cfs, Pineville 1450.",
+   "rating": "slow",
+   "src": "DSR Dec 18 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "On The Water Dec 17",
+   "stretch": "flyzones",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "On The Water Dec 17",
+   "stretch": "upper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "On The Water Dec 17",
+   "stretch": "middle",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "On The Water Dec 17",
+   "stretch": "pulaski",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "On The Water Dec 17",
+   "stretch": "dsrUpper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "On The Water Dec 17",
+   "stretch": "dsrMid",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
+   "rating": "slow",
+   "scope": "river",
+   "src": "On The Water Dec 17",
+   "stretch": "dsrLower",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
+  }
+ ],
+ "conditions": {
+  "crowded": false,
+  "dam_cfs": 750,
+  "date": "2026-12-19",
+  "pineville_cfs": 896,
+  "water_f": 38,
+  "water_src": "Whitaker's Dec 19"
+ },
+ "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-19",
+   "src": "Whitaker's Dec 19"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-17",
+   "src": "Whitaker's Dec 17"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-16",
+   "src": "Whitaker's Dec 16"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-15",
+   "src": "Whitaker's Dec 15"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-14",
+   "src": "Whitaker's Dec 14"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-12",
+   "src": "Whitaker's Dec 12"
+  }
+ ],
+ "catskills": [
+  {
+   "date": "2026-12-14",
+   "note": "Shop says not fishing; trout spawning, leave them undisturbed. Streamers listed: Clousers, Deceivers, Buggers in black, white, olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 14",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Cold, sluggish fish in deep slow lies, short afternoon window; 562 cfs, 38°F. Midges, BWOs, winter stones; Zebra Midge, Juju Baetis, Perdigons.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 13",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Clear, low winter flows push fish to deepest slots and tailouts; rain due Monday. Midges, BWOs, micro caddis; Zebra Midge, Blowtorch, Juju Baetis.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 13",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Trout sluggish but catchable, best midday; 71 cfs, 46.8°F, clear. Zebra Midge, Juju Baetis, BWO emergers, small tungsten nymphs.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Outlook: fish in slow winter lies, midday best; 702 cfs, 45.3°F, clear. Midges, sparse BWOs, small stoneflies; Zebra Midge, Frenchie, sculpins.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Shop says not fishing; trout spawning, leave them alone. 28° water. Streamers listed: Clousers, Deceivers, Buggers in black/white/olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 2",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  }
+ ]
+}
