@@ -88,9 +88,9 @@
  },
  "errors": [
   "DSR: newest Dec 17, already recorded; no Dec 18 report yet.",
-  "Whitaker's: newest Dec 17 (Daily Report 1224), already recorded.",
-  "On The Water: newest Dec 10, already recorded.",
-  "DEC hotline: Dec 18–Jan 1 report (Salmon River as of Dec 16) added.",
+  "Whitaker's: newest Dec 17 (Daily Report 1224), already recorded; excerpt truncated.",
+  "On The Water: newest Dec 10, older than 7 days; not re-added.",
+  "DEC hotline: Dec 18–Jan 1 report (Salmon River as of Dec 16), already recorded.",
   "Paul's Guide Service: newest Dec 14, already recorded.",
   "Dette Flies: newest report Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
@@ -1035,5 +1035,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-18 12:52 ET"
+ "updated": "2026-12-18 19:52 ET"
 }
