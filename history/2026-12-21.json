@@ -1,0 +1,134 @@
+{
+ "reports": [
+  {
+   "date": "2026-12-20",
+   "density": "moderate",
+   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F at 7 AM; dam 750 cfs, Pineville 880.",
+   "rating": "slowmod",
+   "src": "DSR Dec 20 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-20",
+   "density": "moderate",
+   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F at 7 AM; dam 750 cfs, Pineville 880.",
+   "rating": "slowmod",
+   "src": "DSR Dec 20 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-20",
+   "density": "moderate",
+   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F at 7 AM; dam 750 cfs, Pineville 880.",
+   "rating": "slowmod",
+   "src": "DSR Dec 20 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  }
+ ],
+ "conditions": {
+  "crowded": false,
+  "dam_cfs": 750,
+  "date": "2026-12-21",
+  "pineville_cfs": 880,
+  "water_f": 37,
+  "water_src": "DSR Dec 20 (7 AM)"
+ },
+ "colors": [
+  {
+   "color": "pink",
+   "date": "2026-12-19",
+   "src": "Whitaker's Dec 19"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-17",
+   "src": "Whitaker's Dec 17"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-16",
+   "src": "Whitaker's Dec 16"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-15",
+   "src": "Whitaker's Dec 15"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-14",
+   "src": "Whitaker's Dec 14"
+  }
+ ],
+ "catskills": [
+  {
+   "date": "2026-12-20",
+   "note": "Fish deep in slowest winter pools, won't chase; 787 cfs, 36.3°F, clear. Midges, light BWOs, stoneflies; Blowtorch, Zebra Midge, Juju Baetis.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 20",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-20",
+   "note": "Trout sluggish but catchable in deep pools, slow seams; 105 cfs, 43.7°F, clear. Midges, BWOs, winter stones; Juju Baetis, Zebra Midge, Blowtorch.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 20",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-14",
+   "note": "Shop says not fishing; trout spawning, leave them undisturbed. Streamers listed: Clousers, Deceivers, Buggers in black, white, olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 14",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Cold, sluggish fish in deep slow lies, short afternoon window; 562 cfs, 38°F. Midges, BWOs, winter stones; Zebra Midge, Juju Baetis, Perdigons.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 13",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Clear, low winter flows push fish to deepest slots and tailouts; rain due Monday. Midges, BWOs, micro caddis; Zebra Midge, Blowtorch, Juju Baetis.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 13",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Trout sluggish but catchable, best midday; 71 cfs, 46.8°F, clear. Zebra Midge, Juju Baetis, BWO emergers, small tungsten nymphs.",
+   "rating": "moderate",
+   "river": "ns",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Outlook: fish in slow winter lies, midday best; 702 cfs, 45.3°F, clear. Midges, sparse BWOs, small stoneflies; Zebra Midge, Frenchie, sculpins.",
+   "rating": "moderate",
+   "river": "bk",
+   "src": "Fly Fish Food Dec 6",
+   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Shop says not fishing; trout spawning, leave them alone. 28° water. Streamers listed: Clousers, Deceivers, Buggers in black/white/olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 2",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  }
+ ]
+}
