@@ -101,30 +101,26 @@
    "color": "pink",
    "date": "2026-12-16",
    "src": "Whitaker's Dec 16"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-15",
-   "src": "Whitaker's Dec 15"
   }
  ],
  "conditions": {
   "crowded": false,
-  "dam_cfs": 750,
-  "date": "2026-12-22",
-  "pineville_cfs": 888,
+  "dam_cfs": 1000,
+  "date": "2026-12-23",
+  "pineville_cfs": 880,
   "water_f": 37,
-  "water_src": "Whitaker's Dec 22"
+  "water_src": "Whitaker's Dec 23"
  },
  "errors": [
-  "DSR: newest Dec 21, already recorded (no sections or colors named).",
-  "Whitaker's: Dec 22 report added (river-wide; no flows given).",
+  "DSR: Dec 22 report added (whole run; no sections or colors named; release rising to 1000 cfs at 6 PM Dec 22).",
+  "Whitaker's: Dec 23 post is a holiday-hours notice only (37°F); no fishing rating. Dec 22 already recorded.",
   "On The Water: newest Dec 17, already recorded.",
   "DEC hotline: Dec 18–Jan 1 report (Salmon River as of Dec 16), already recorded.",
   "Paul's Guide Service: newest Dec 14; older than 7 days, not added.",
   "Dette Flies: newest report Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
   "West Branch Angler (Orvis): last updated Dec 21, already recorded.",
+  "Fly Fish Food (Beaverkill, Neversink): newest Dec 20, already recorded.",
   "Trout Town Flies / Catskills searches: nothing dated within 10 days found."
  ],
  "reports": [
@@ -192,6 +188,33 @@
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1228"
   },
   {
+   "date": "2026-12-22",
+   "density": "moderate",
+   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F; dam 750 rising to 1000 cfs, Pineville 880.",
+   "rating": "slowmod",
+   "src": "DSR Dec 22 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-22",
+   "density": "moderate",
+   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F; dam 750 rising to 1000 cfs, Pineville 880.",
+   "rating": "slowmod",
+   "src": "DSR Dec 22 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-22",
+   "density": "moderate",
+   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F; dam 750 rising to 1000 cfs, Pineville 880.",
+   "rating": "slowmod",
+   "src": "DSR Dec 22 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
    "date": "2026-12-21",
    "note": "Steelhead spread top to bottom in deeper holes, larger runs, softer edges, inside seams; steady action; 37°F; pink worms.",
    "rating": "scattered",
@@ -1034,99 +1057,9 @@
    "note": "Slow to moderate all day; wind hurt afternoon; anglers spread out. Steelhead and a few browns.",
    "rating": "slowmod",
    "src": "DSR Dec 13 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-12",
-   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 12",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
-  },
-  {
-   "date": "2026-12-12",
-   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 12",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
-  },
-  {
-   "date": "2026-12-12",
-   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 12",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
-  },
-  {
-   "date": "2026-12-12",
-   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 12",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
-  },
-  {
-   "date": "2026-12-12",
-   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 12",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
-  },
-  {
-   "date": "2026-12-12",
-   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 12",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
-  },
-  {
-   "date": "2026-12-12",
-   "note": "Steelhead spread top to bottom; at 500 cfs expect them on softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 12",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1220"
-  },
-  {
-   "date": "2026-12-12",
-   "density": "moderate",
-   "note": "Moderate success through the day across the run, moderate angler numbers; 41°F at 4 PM; dam 500 cfs, Pineville 655.",
-   "rating": "moderate",
-   "src": "DSR Dec 12 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-12",
-   "density": "moderate",
-   "note": "Moderate success through the day across the run, moderate angler numbers; 41°F at 4 PM; dam 500 cfs, Pineville 655.",
-   "rating": "moderate",
-   "src": "DSR Dec 12 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-12",
-   "density": "moderate",
-   "note": "Moderate success through the day across the run, moderate angler numbers; 41°F at 4 PM; dam 500 cfs, Pineville 655.",
-   "rating": "moderate",
-   "src": "DSR Dec 12 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-22 19:52 ET"
+ "updated": "2026-12-23 12:53 ET"
 }
