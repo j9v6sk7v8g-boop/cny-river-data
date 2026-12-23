@@ -79,6 +79,11 @@
  "colors": [
   {
    "color": "pink",
+   "date": "2026-12-22",
+   "src": "Whitaker's Dec 22"
+  },
+  {
+   "color": "pink",
    "date": "2026-12-21",
    "src": "Whitaker's Dec 21"
   },
@@ -109,20 +114,83 @@
   "date": "2026-12-22",
   "pineville_cfs": 888,
   "water_f": 37,
-  "water_src": "DSR Dec 21"
+  "water_src": "Whitaker's Dec 22"
  },
  "errors": [
-  "DSR: Dec 21 report added (whole run, no sections or colors named).",
-  "Whitaker's: newest Dec 21, already recorded.",
+  "DSR: newest Dec 21, already recorded (no sections or colors named).",
+  "Whitaker's: Dec 22 report added (river-wide; no flows given).",
   "On The Water: newest Dec 17, already recorded.",
   "DEC hotline: Dec 18–Jan 1 report (Salmon River as of Dec 16), already recorded.",
   "Paul's Guide Service: newest Dec 14; older than 7 days, not added.",
   "Dette Flies: newest report Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
-  "West Branch Angler (Orvis): Dec 21 update added.",
-  "Trout Town Flies / Catskills searches: nothing new dated within 10 days found."
+  "West Branch Angler (Orvis): last updated Dec 21, already recorded.",
+  "Trout Town Flies / Catskills searches: nothing dated within 10 days found."
  ],
  "reports": [
+  {
+   "date": "2026-12-22",
+   "note": "Steelhead spread top to bottom in softer edges, seams of deeper holes and runs; steady action; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 22",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1228"
+  },
+  {
+   "date": "2026-12-22",
+   "note": "Steelhead spread top to bottom in softer edges, seams of deeper holes and runs; steady action; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 22",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1228"
+  },
+  {
+   "date": "2026-12-22",
+   "note": "Steelhead spread top to bottom in softer edges, seams of deeper holes and runs; steady action; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 22",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1228"
+  },
+  {
+   "date": "2026-12-22",
+   "note": "Steelhead spread top to bottom in softer edges, seams of deeper holes and runs; steady action; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 22",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1228"
+  },
+  {
+   "date": "2026-12-22",
+   "note": "Steelhead spread top to bottom in softer edges, seams of deeper holes and runs; steady action; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 22",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1228"
+  },
+  {
+   "date": "2026-12-22",
+   "note": "Steelhead spread top to bottom in softer edges, seams of deeper holes and runs; steady action; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 22",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1228"
+  },
+  {
+   "date": "2026-12-22",
+   "note": "Steelhead spread top to bottom in softer edges, seams of deeper holes and runs; steady action; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 22",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1228"
+  },
   {
    "date": "2026-12-21",
    "note": "Steelhead spread top to bottom in deeper holes, larger runs, softer edges, inside seams; steady action; 37°F; pink worms.",
@@ -1060,5 +1128,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-22 12:53 ET"
+ "updated": "2026-12-22 19:52 ET"
 }
