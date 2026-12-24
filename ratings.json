@@ -107,13 +107,13 @@
   "crowded": false,
   "dam_cfs": 1000,
   "date": "2026-12-23",
-  "pineville_cfs": 880,
-  "water_f": 37,
-  "water_src": "Whitaker's Dec 23"
+  "pineville_cfs": 1300,
+  "water_f": 38,
+  "water_src": "DSR Dec 23 (3:15 PM)"
  },
  "errors": [
-  "DSR: Dec 22 report added (whole run; no sections or colors named; release rising to 1000 cfs at 6 PM Dec 22).",
-  "Whitaker's: Dec 23 post is a holiday-hours notice only (37°F); no fishing rating. Dec 22 already recorded.",
+  "DSR: Dec 23 report added (whole run, slow, low density; no sections or colors named).",
+  "Whitaker's: Dec 23 post is a holiday greeting/hours notice only (37°F header); no fishing rating. Dec 22 already recorded.",
   "On The Water: newest Dec 17, already recorded.",
   "DEC hotline: Dec 18–Jan 1 report (Salmon River as of Dec 16), already recorded.",
   "Paul's Guide Service: newest Dec 14; older than 7 days, not added.",
@@ -124,6 +124,33 @@
   "Trout Town Flies / Catskills searches: nothing dated within 10 days found."
  ],
  "reports": [
+  {
+   "date": "2026-12-23",
+   "density": "low",
+   "note": "Slow success across the run, low angler numbers; 36°F at 5 AM, 38°F by 3:15 PM; dam 1000 cfs, Pineville 1300.",
+   "rating": "slow",
+   "src": "DSR Dec 23 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-23",
+   "density": "low",
+   "note": "Slow success across the run, low angler numbers; 36°F at 5 AM, 38°F by 3:15 PM; dam 1000 cfs, Pineville 1300.",
+   "rating": "slow",
+   "src": "DSR Dec 23 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-23",
+   "density": "low",
+   "note": "Slow success across the run, low angler numbers; 36°F at 5 AM, 38°F by 3:15 PM; dam 1000 cfs, Pineville 1300.",
+   "rating": "slow",
+   "src": "DSR Dec 23 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/"
+  },
   {
    "date": "2026-12-22",
    "note": "Steelhead spread top to bottom in softer edges, seams of deeper holes and runs; steady action; 37°F; pink worms.",
@@ -1061,5 +1088,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-23 12:53 ET"
+ "updated": "2026-12-23 19:52 ET"
 }
