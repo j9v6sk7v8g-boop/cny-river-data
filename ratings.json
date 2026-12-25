@@ -99,13 +99,14 @@
  },
  "errors": [
   "DSR: newest report Dec 23 (whole run, slow, low density), already recorded; no Dec 24 report yet.",
-  "Whitaker's: newest post Dec 23 is a holiday notice only (37°F header), no rating; Dec 22 already recorded.",
+  "Whitaker's: newest post Dec 23 is a holiday notice only (shop closed Dec 24-25), no rating; Dec 22 already recorded.",
   "On The Water: newest Dec 17, already recorded.",
   "DEC hotline: Dec 18–Jan 1 report (Salmon River as of Dec 16), already recorded.",
   "Paul's Guide Service: newest Dec 14; older than 7 days, not added.",
   "Dette Flies: newest report Sep 21; stale.",
   "Beaverkill weekly: newest Oct 4; stale.",
   "West Branch Angler (Orvis): last updated Dec 21, already recorded.",
+  "Fly Fish Food Beaverkill/Neversink: newest Dec 20, already recorded.",
   "Trout Town Flies / Catskills searches: nothing dated within 10 days found."
  ],
  "reports": [
@@ -1046,5 +1047,5 @@
    "url": "https://douglastonsalmonrun.com/"
   }
  ],
- "updated": "2026-12-24 12:52 ET"
+ "updated": "2026-12-24 19:52 ET"
 }
