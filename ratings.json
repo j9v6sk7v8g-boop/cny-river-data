@@ -87,17 +87,21 @@
  "conditions": {
   "crowded": false,
   "dam_cfs": 1000,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "pineville_cfs": 1520,
   "water_f": 41.2,
   "water_src": "DSR Dec 24 (noon peak)"
  },
  "errors": [
-  "Whitaker's Dec 23 report is a holiday notice with no fishing details; shop closed Dec 24–25",
+  "DSR newest report Dec 24 (older than D-1); no new DSR rows. Dec 24 report has no section breakdown; beads named without a color",
+  "Whitaker's newest post Dec 23 is a holiday notice with no fishing details",
+  "On The Water Dec 23 already recorded; no new weekly report",
+  "DEC hotline Dec 18–Jan 1 already recorded; no new text",
   "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
-  "DSR Dec 24 report has no AM/PM label and no section breakdown; beads named without a color",
   "Dette Flies newest report Sep 21, stale",
   "Beaverkill weekly report newest Oct 4, stale",
+  "West Branch Angler (Orvis) last updated Dec 21, already recorded",
+  "Fly Fish Food Beaverkill/Neversink Dec 20 reports already recorded",
   "Trout Town Flies: no report found by search; Catskills search found no new reports dated within 10 days"
  ],
  "reports": [
@@ -937,70 +941,7 @@
    "src": "DEC hotline Dec 18–Jan 1",
    "stretch": "dsrLower",
    "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
-  },
-  {
-   "date": "2026-12-15",
-   "note": "Release up to 1500 cfs after rain; steelhead spread top to bottom, try softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 15",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1222"
-  },
-  {
-   "date": "2026-12-15",
-   "note": "Release up to 1500 cfs after rain; steelhead spread top to bottom, try softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 15",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1222"
-  },
-  {
-   "date": "2026-12-15",
-   "note": "Release up to 1500 cfs after rain; steelhead spread top to bottom, try softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 15",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1222"
-  },
-  {
-   "date": "2026-12-15",
-   "note": "Release up to 1500 cfs after rain; steelhead spread top to bottom, try softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 15",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1222"
-  },
-  {
-   "date": "2026-12-15",
-   "note": "Release up to 1500 cfs after rain; steelhead spread top to bottom, try softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 15",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1222"
-  },
-  {
-   "date": "2026-12-15",
-   "note": "Release up to 1500 cfs after rain; steelhead spread top to bottom, try softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 15",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1222"
-  },
-  {
-   "date": "2026-12-15",
-   "note": "Release up to 1500 cfs after rain; steelhead spread top to bottom, try softer edges and inside seams; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 15",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1222"
   }
  ],
- "updated": "2026-12-25 19:52 ET"
+ "updated": "2026-12-26 12:52 ET"
 }
