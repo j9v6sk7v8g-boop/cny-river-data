@@ -11,8 +11,8 @@
   },
   {
    "date": "2026-12-20",
-   "note": "Fish deep in slowest winter pools, won't chase; 787 cfs, 36.3°F, clear. Midges, light BWOs, stoneflies; Blowtorch, Zebra Midge, Juju Baetis.",
-   "rating": "moderate",
+   "note": "Tough; fish deep in slowest pools, 787 cfs, 36.3°F. Midges, light BWOs, stoneflies; Blowtorch, Zebra Midge, Juju Baetis.",
+   "rating": "slow",
    "river": "bk",
    "src": "Fly Fish Food Dec 20",
    "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
@@ -90,19 +90,15 @@
   "date": "2026-12-25",
   "pineville_cfs": 1520,
   "water_f": 41.2,
-  "water_src": "DSR Dec 24 PM (noon peak)"
+  "water_src": "DSR Dec 24 (noon peak)"
  },
  "errors": [
-  "Whitaker's: newest post Dec 23 is a holiday greeting only, no rating; nothing newer.",
-  "On The Water: newest Dec 17, already recorded.",
-  "DEC hotline: Dec 18–Jan 1 report (Salmon River as of Dec 16), already recorded.",
-  "Paul's Guide Service: newest Dec 14; older than 7 days, not added.",
-  "DSR Dec 24 PM: no colors named (only 'large bright beads').",
-  "Dette Flies: newest report Sep 21; stale.",
-  "Beaverkill weekly: newest Oct 4; stale.",
-  "West Branch Angler (Orvis): last updated Dec 21, already recorded.",
-  "Fly Fish Food Beaverkill/Neversink: not rechecked this run; Dec 20 rows carried forward.",
-  "Trout Town Flies / Catskills searches: nothing dated within 10 days found."
+  "Whitaker's Dec 23 report is a holiday notice with no fishing details; shop closed Dec 24–25",
+  "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
+  "DSR Dec 24 report has no AM/PM label and no section breakdown; beads named without a color",
+  "Dette Flies newest report Sep 21, stale",
+  "Beaverkill weekly report newest Oct 4, stale",
+  "Trout Town Flies: no report found by search; Catskills search found no new reports dated within 10 days"
  ],
  "reports": [
   {
@@ -133,31 +129,121 @@
    "url": "https://douglastonsalmonrun.com/"
   },
   {
+   "date": "2026-12-24",
+   "density": "low",
+   "note": "Slow across the run, light pressure; 1000 cfs release, temps near 41°F; steelhead on large bright beads.",
+   "rating": "slow",
+   "src": "DSR Dec 24 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-24",
+   "density": "low",
+   "note": "Slow across the run, light pressure; 1000 cfs release, temps near 41°F; steelhead on large bright beads.",
+   "rating": "slow",
+   "src": "DSR Dec 24 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-24",
+   "density": "low",
+   "note": "Slow across the run, light pressure; 1000 cfs release, temps near 41°F; steelhead on large bright beads.",
+   "rating": "slow",
+   "src": "DSR Dec 24 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "dsrLower",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "dsrMid",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "dsrUpper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "pulaski",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "middle",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "upper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "flyzones",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
    "date": "2026-12-23",
    "density": "low",
-   "note": "Slow success across the run, low angler numbers; 36°F at 5 AM, 38°F by 3:15 PM; dam 1000 cfs, Pineville 1300.",
+   "note": "Slow fishing, light pressure on high 1000 cfs release; steelhead and browns.",
    "rating": "slow",
    "src": "DSR Dec 23 (whole DSR)",
    "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/"
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-12-23",
    "density": "low",
-   "note": "Slow success across the run, low angler numbers; 36°F at 5 AM, 38°F by 3:15 PM; dam 1000 cfs, Pineville 1300.",
+   "note": "Slow fishing, light pressure on high 1000 cfs release; steelhead and browns.",
    "rating": "slow",
    "src": "DSR Dec 23 (whole DSR)",
    "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/"
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-12-23",
    "density": "low",
-   "note": "Slow success across the run, low angler numbers; 36°F at 5 AM, 38°F by 3:15 PM; dam 1000 cfs, Pineville 1300.",
+   "note": "Slow fishing, light pressure on high 1000 cfs release; steelhead and browns.",
    "rating": "slow",
    "src": "DSR Dec 23 (whole DSR)",
    "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/"
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   },
   {
    "date": "2026-12-22",
@@ -225,7 +311,7 @@
   {
    "date": "2026-12-22",
    "density": "moderate",
-   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F; dam 750 rising to 1000 cfs, Pineville 880.",
+   "note": "Slow to moderate steelhead action, moderate pressure; release raised to 1000 cfs evening.",
    "rating": "slowmod",
    "src": "DSR Dec 22 (whole DSR)",
    "stretch": "dsrLower",
@@ -234,7 +320,7 @@
   {
    "date": "2026-12-22",
    "density": "moderate",
-   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F; dam 750 rising to 1000 cfs, Pineville 880.",
+   "note": "Slow to moderate steelhead action, moderate pressure; release raised to 1000 cfs evening.",
    "rating": "slowmod",
    "src": "DSR Dec 22 (whole DSR)",
    "stretch": "dsrMid",
@@ -243,7 +329,7 @@
   {
    "date": "2026-12-22",
    "density": "moderate",
-   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F; dam 750 rising to 1000 cfs, Pineville 880.",
+   "note": "Slow to moderate steelhead action, moderate pressure; release raised to 1000 cfs evening.",
    "rating": "slowmod",
    "src": "DSR Dec 22 (whole DSR)",
    "stretch": "dsrUpper",
@@ -315,7 +401,7 @@
   {
    "date": "2026-12-21",
    "density": "low",
-   "note": "Slow day across the whole run; 750 cfs release, 37°F water.",
+   "note": "Slow steelhead fishing, light pressure, 750 cfs release, water 37°F.",
    "rating": "slow",
    "src": "DSR Dec 21 (whole DSR)",
    "stretch": "dsrLower",
@@ -324,7 +410,7 @@
   {
    "date": "2026-12-21",
    "density": "low",
-   "note": "Slow day across the whole run; 750 cfs release, 37°F water.",
+   "note": "Slow steelhead fishing, light pressure, 750 cfs release, water 37°F.",
    "rating": "slow",
    "src": "DSR Dec 21 (whole DSR)",
    "stretch": "dsrMid",
@@ -333,7 +419,7 @@
   {
    "date": "2026-12-21",
    "density": "low",
-   "note": "Slow day across the whole run; 750 cfs release, 37°F water.",
+   "note": "Slow steelhead fishing, light pressure, 750 cfs release, water 37°F.",
    "rating": "slow",
    "src": "DSR Dec 21 (whole DSR)",
    "stretch": "dsrUpper",
@@ -791,7 +877,7 @@
   },
   {
    "date": "2026-12-16",
-   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "note": "Salmon run slowed; browns and steelhead caught at high flows. Floating eggs or beads suggested.",
    "rating": "slow",
    "scope": "river",
    "src": "DEC hotline Dec 18–Jan 1",
@@ -800,7 +886,7 @@
   },
   {
    "date": "2026-12-16",
-   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "note": "Salmon run slowed; browns and steelhead caught at high flows. Floating eggs or beads suggested.",
    "rating": "slow",
    "scope": "river",
    "src": "DEC hotline Dec 18–Jan 1",
@@ -809,7 +895,7 @@
   },
   {
    "date": "2026-12-16",
-   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "note": "Salmon run slowed; browns and steelhead caught at high flows. Floating eggs or beads suggested.",
    "rating": "slow",
    "scope": "river",
    "src": "DEC hotline Dec 18–Jan 1",
@@ -818,7 +904,7 @@
   },
   {
    "date": "2026-12-16",
-   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "note": "Salmon run slowed; browns and steelhead caught at high flows. Floating eggs or beads suggested.",
    "rating": "slow",
    "scope": "river",
    "src": "DEC hotline Dec 18–Jan 1",
@@ -827,7 +913,7 @@
   },
   {
    "date": "2026-12-16",
-   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "note": "Salmon run slowed; browns and steelhead caught at high flows. Floating eggs or beads suggested.",
    "rating": "slow",
    "scope": "river",
    "src": "DEC hotline Dec 18–Jan 1",
@@ -836,7 +922,7 @@
   },
   {
    "date": "2026-12-16",
-   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "note": "Salmon run slowed; browns and steelhead caught at high flows. Floating eggs or beads suggested.",
    "rating": "slow",
    "scope": "river",
    "src": "DEC hotline Dec 18–Jan 1",
@@ -845,7 +931,7 @@
   },
   {
    "date": "2026-12-16",
-   "note": "Salmon fishing slowed river-wide; browns and steelhead still caught on floating eggs, beads; flow 1800 cfs.",
+   "note": "Salmon run slowed; browns and steelhead caught at high flows. Floating eggs or beads suggested.",
    "rating": "slow",
    "scope": "river",
    "src": "DEC hotline Dec 18–Jan 1",
@@ -916,5 +1002,5 @@
    "url": "https://whitakers.com/blogs/daily-report/daily-report-1222"
   }
  ],
- "updated": "2026-12-25 12:52 ET"
+ "updated": "2026-12-25 19:52 ET"
 }

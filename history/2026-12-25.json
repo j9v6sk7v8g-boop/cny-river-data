@@ -26,6 +26,96 @@
    "src": "DSR Dec 24 PM (whole DSR)",
    "stretch": "dsrUpper",
    "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-24",
+   "density": "low",
+   "note": "Slow across the run, light pressure; 1000 cfs release, temps near 41°F; steelhead on large bright beads.",
+   "rating": "slow",
+   "src": "DSR Dec 24 (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-24",
+   "density": "low",
+   "note": "Slow across the run, light pressure; 1000 cfs release, temps near 41°F; steelhead on large bright beads.",
+   "rating": "slow",
+   "src": "DSR Dec 24 (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-24",
+   "density": "low",
+   "note": "Slow across the run, light pressure; 1000 cfs release, temps near 41°F; steelhead on large bright beads.",
+   "rating": "slow",
+   "src": "DSR Dec 24 (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "dsrLower",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "dsrMid",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "dsrUpper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "pulaski",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "middle",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "upper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Steelhead plentiful; expect holiday crowds, slow down and work slower water as fish settle in.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 23",
+   "stretch": "flyzones",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-23-2026"
   }
  ],
  "conditions": {
@@ -34,7 +124,7 @@
   "date": "2026-12-25",
   "pineville_cfs": 1520,
   "water_f": 41.2,
-  "water_src": "DSR Dec 24 PM (noon peak)"
+  "water_src": "DSR Dec 24 (noon peak)"
  },
  "colors": [
   {
@@ -65,8 +155,8 @@
   },
   {
    "date": "2026-12-20",
-   "note": "Fish deep in slowest winter pools, won't chase; 787 cfs, 36.3°F, clear. Midges, light BWOs, stoneflies; Blowtorch, Zebra Midge, Juju Baetis.",
-   "rating": "moderate",
+   "note": "Tough; fish deep in slowest pools, 787 cfs, 36.3°F. Midges, light BWOs, stoneflies; Blowtorch, Zebra Midge, Juju Baetis.",
+   "rating": "slow",
    "river": "bk",
    "src": "Fly Fish Food Dec 20",
    "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
