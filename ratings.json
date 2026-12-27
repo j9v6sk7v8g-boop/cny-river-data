@@ -93,15 +93,15 @@
   "water_src": "DSR Dec 24 (noon peak)"
  },
  "errors": [
-  "DSR newest report Dec 24 (older than D-1); no new DSR rows. Dec 24 report has no section breakdown; beads named without a color",
-  "Whitaker's newest post Dec 23 is a holiday notice with no fishing details",
-  "On The Water Dec 23 already recorded; no new weekly report",
+  "DSR newest report Dec 24 (older than D-1); no new DSR rows",
+  "Whitaker's newest post Dec 23 (older than D-1), holiday notice with no fishing details",
+  "On The Water Dec 23 already recorded; no newer weekly report",
   "DEC hotline Dec 18–Jan 1 already recorded; no new text",
   "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
   "Dette Flies newest report Sep 21, stale",
   "Beaverkill weekly report newest Oct 4, stale",
   "West Branch Angler (Orvis) last updated Dec 21, already recorded",
-  "Fly Fish Food Beaverkill/Neversink Dec 20 reports already recorded",
+  "Fly Fish Food Beaverkill/Neversink Dec 20 reports already recorded; next update Dec 27",
   "Trout Town Flies: no report found by search; Catskills search found no new reports dated within 10 days"
  ],
  "reports": [
@@ -943,5 +943,5 @@
    "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/central-new-york-hotline"
   }
  ],
- "updated": "2026-12-26 12:52 ET"
+ "updated": "2026-12-26 19:52 ET"
 }
