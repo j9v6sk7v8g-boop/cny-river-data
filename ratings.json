@@ -104,15 +104,13 @@
   "water_src": "DSR Dec 26 (3 PM)"
  },
  "errors": [
-  "Whitaker's newest post Dec 23 (older than D-1), holiday notice with no fishing details",
-  "On The Water Dec 23 already recorded; no newer weekly report",
-  "DEC hotline Dec 18–Jan 1 already recorded; no new text",
+  "No new Salmon River reports since the 12:52 ET run: DSR newest still Dec 26 (whole run, no sections/colors)",
+  "Whitaker's newest post Dec 23 (holiday notice, no fishing details), older than D-1",
+  "On The Water Dec 23 and DEC hotline Dec 18–Jan 1 already recorded",
   "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
-  "DSR Dec 26 report names no sections, colors or fish movement; treated as whole DSR",
-  "Dette Flies newest report Sep 21, stale",
-  "Beaverkill weekly report newest Oct 4, stale",
+  "Dette Flies newest Sep 21 and Beaverkill weekly newest Oct 4: stale",
   "West Branch Angler (Orvis) last updated Dec 21, already recorded",
-  "Trout Town Flies: no report found by search; Catskills search found no new shop reports dated within 10 days (used Fly Fish Food Dec 27)"
+  "Trout Town Flies: no report found by search; no other new Catskills shop reports within 10 days"
  ],
  "reports": [
   {
@@ -827,5 +825,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-27 12:52 ET"
+ "updated": "2026-12-27 19:52 ET"
 }
