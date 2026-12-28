@@ -65,22 +65,6 @@
    "river": "ns",
    "src": "Fly Fish Food Dec 13",
    "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
-  },
-  {
-   "date": "2026-12-06",
-   "note": "Trout sluggish but catchable, best midday; 71 cfs, 46.8°F, clear. Zebra Midge, Juju Baetis, BWO emergers, small tungsten nymphs.",
-   "rating": "moderate",
-   "river": "ns",
-   "src": "Fly Fish Food Dec 6",
-   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/neversink-river"
-  },
-  {
-   "date": "2026-12-06",
-   "note": "Outlook: fish in slow winter lies, midday best; 702 cfs, 45.3°F, clear. Midges, sparse BWOs, small stoneflies; Zebra Midge, Frenchie, sculpins.",
-   "rating": "moderate",
-   "river": "bk",
-   "src": "Fly Fish Food Dec 6",
-   "url": "https://www.flyfishfood.com/blogs/fly-fishing-reports/beaverkill-river"
   }
  ],
  "colors": [
@@ -93,27 +77,124 @@
    "color": "pink",
    "date": "2026-12-21",
    "src": "Whitaker's Dec 21"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-27",
+   "src": "Whitaker's Dec 27"
   }
  ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 1000,
-  "date": "2026-12-27",
-  "pineville_cfs": 1480,
+  "date": "2026-12-28",
+  "pineville_cfs": 1430,
   "water_f": 38,
-  "water_src": "DSR Dec 26 (3 PM)"
+  "water_src": "DSR Dec 27 (3 PM)"
  },
  "errors": [
-  "No new Salmon River reports since the 12:52 ET run: DSR newest still Dec 26 (whole run, no sections/colors)",
-  "Whitaker's newest post Dec 23 (holiday notice, no fishing details), older than D-1",
-  "On The Water Dec 23 and DEC hotline Dec 18–Jan 1 already recorded",
+  "DSR newest report Dec 27 (whole run, no sections or colors); Dec 26 and older already recorded",
+  "Whitaker's Dec 27 report used; no place-specific quality words",
+  "On The Water newest Dec 23, already recorded",
+  "DEC hotline Dec 18–Jan 1 (text as of Dec 16) older than 7 days; skipped",
   "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
   "Dette Flies newest Sep 21 and Beaverkill weekly newest Oct 4: stale",
   "West Branch Angler (Orvis) last updated Dec 21, already recorded",
+  "Fly Fish Food Beaverkill and Neversink Dec 27 already recorded",
   "Trout Town Flies: no report found by search; no other new Catskills shop reports within 10 days"
  ],
  "reports": [
   {
+   "date": "2026-12-27",
+   "density": "moderate",
+   "note": "Slow steelhead fishing, moderate angler numbers; 36–38°F; dam 1000 cfs, Pineville 1430.",
+   "rating": "slow",
+   "src": "DSR Dec 27 PM (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-27",
+   "density": "moderate",
+   "note": "Slow steelhead fishing, moderate angler numbers; 36–38°F; dam 1000 cfs, Pineville 1430.",
+   "rating": "slow",
+   "src": "DSR Dec 27 PM (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-27",
+   "density": "moderate",
+   "note": "Slow steelhead fishing, moderate angler numbers; 36–38°F; dam 1000 cfs, Pineville 1430.",
+   "rating": "slow",
+   "src": "DSR Dec 27 PM (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; steady results; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 27",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1230"
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; steady results; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 27",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1230"
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; steady results; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 27",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1230"
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; steady results; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 27",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1230"
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; steady results; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 27",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1230"
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; steady results; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 27",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1230"
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; steady results; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 27",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1230"
+  },
+  {
    "date": "2026-12-26",
    "density": "moderate",
    "note": "Slow steelhead fishing, moderate angler numbers; 37–38°F; dam 1000 cfs, Pineville 1480.",
@@ -668,162 +749,9 @@
    "note": "Slow success across the run, very low angler numbers; 39°F at 4 PM; dam 750 cfs, Pineville 1450.",
    "rating": "slow",
    "src": "DSR Dec 18 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 17",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 17",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 17",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 17",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 17",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 17",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Release 1500 cfs, Pineville 1780; steelhead spread top to bottom on softer edges, inside seams; 39°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 17",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1224"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
-   "rating": "slow",
-   "scope": "river",
-   "src": "On The Water Dec 17",
-   "stretch": "flyzones",
-   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
-   "rating": "slow",
-   "scope": "river",
-   "src": "On The Water Dec 17",
-   "stretch": "upper",
-   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
-   "rating": "slow",
-   "scope": "river",
-   "src": "On The Water Dec 17",
-   "stretch": "middle",
-   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
-   "rating": "slow",
-   "scope": "river",
-   "src": "On The Water Dec 17",
-   "stretch": "pulaski",
-   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
-   "rating": "slow",
-   "scope": "river",
-   "src": "On The Water Dec 17",
-   "stretch": "dsrUpper",
-   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
-   "rating": "slow",
-   "scope": "river",
-   "src": "On The Water Dec 17",
-   "stretch": "dsrMid",
-   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
-  },
-  {
-   "date": "2026-12-17",
-   "note": "Days of high water made the bite tougher; drop to 750 cfs expected to revive it; bright 10–12mm beads.",
-   "rating": "slow",
-   "scope": "river",
-   "src": "On The Water Dec 17",
-   "stretch": "dsrLower",
-   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-17-2026"
-  },
-  {
-   "date": "2026-12-17",
-   "density": "low",
-   "note": "Slow success across the run, very low angler numbers; about 39°F; dam 1500 cfs, Pineville 1770.",
-   "rating": "slow",
-   "src": "DSR Dec 17 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-17",
-   "density": "low",
-   "note": "Slow success across the run, very low angler numbers; about 39°F; dam 1500 cfs, Pineville 1770.",
-   "rating": "slow",
-   "src": "DSR Dec 17 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-17",
-   "density": "low",
-   "note": "Slow success across the run, very low angler numbers; about 39°F; dam 1500 cfs, Pineville 1770.",
-   "rating": "slow",
-   "src": "DSR Dec 17 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-27 19:52 ET"
+ "updated": "2026-12-28 12:52 ET"
 }
