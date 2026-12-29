@@ -70,32 +70,31 @@
  "colors": [
   {
    "color": "pink",
-   "date": "2026-12-22",
-   "src": "Whitaker's Dec 22"
-  },
-  {
-   "color": "pink",
-   "date": "2026-12-21",
-   "src": "Whitaker's Dec 21"
+   "date": "2026-12-29",
+   "src": "Whitaker's Dec 29"
   },
   {
    "color": "pink",
    "date": "2026-12-27",
    "src": "Whitaker's Dec 27"
+  },
+  {
+   "color": "pink",
+   "date": "2026-12-22",
+   "src": "Whitaker's Dec 22"
   }
  ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 1000,
-  "date": "2026-12-28",
-  "pineville_cfs": 1430,
-  "water_f": 38,
-  "water_src": "DSR Dec 27 (3 PM)"
+  "date": "2026-12-29",
+  "pineville_cfs": 1380,
+  "water_f": 37,
+  "water_src": "Whitaker's Dec 29"
  },
  "errors": [
-  "DSR newest report Dec 27 (whole run, no sections or colors); already recorded, no Dec 28 report yet",
-  "Whitaker's newest Dec 27, already recorded",
-  "On The Water newest Dec 23, already recorded",
+  "DSR Dec 28 density reported as 'low to moderate'; recorded as moderate",
+  "On The Water feed fetch failed (server error); newest recorded remains Dec 23",
   "DEC hotline Dec 18–Jan 1 (text as of Dec 16) older than 7 days; skipped",
   "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
   "Dette Flies newest Sep 21 and Beaverkill weekly newest Oct 4: stale",
@@ -104,6 +103,96 @@
  ],
  "reports": [
   {
+   "date": "2026-12-29",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; bank anglers mostly upriver; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 29",
+   "stretch": "dsrLower",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1231"
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; bank anglers mostly upriver; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 29",
+   "stretch": "dsrMid",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1231"
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; bank anglers mostly upriver; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 29",
+   "stretch": "dsrUpper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1231"
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; bank anglers mostly upriver; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 29",
+   "stretch": "pulaski",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1231"
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; bank anglers mostly upriver; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 29",
+   "stretch": "middle",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1231"
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; bank anglers mostly upriver; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 29",
+   "stretch": "upper",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1231"
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Higher water; steelhead spread top to bottom on softer edges, inside seams; bank anglers mostly upriver; 37°F; pink worms.",
+   "rating": "scattered",
+   "scope": "river",
+   "src": "Whitaker's Dec 29",
+   "stretch": "flyzones",
+   "url": "https://whitakers.com/blogs/daily-report/daily-report-1231"
+  },
+  {
+   "date": "2026-12-28",
+   "density": "moderate",
+   "note": "Slow steelhead fishing, low-to-moderate angler numbers; 37°F; dam 1000 cfs, Pineville 1390.",
+   "rating": "slow",
+   "src": "DSR Dec 28 PM (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-28",
+   "density": "moderate",
+   "note": "Slow steelhead fishing, low-to-moderate angler numbers; 37°F; dam 1000 cfs, Pineville 1390.",
+   "rating": "slow",
+   "src": "DSR Dec 28 PM (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-28",
+   "density": "moderate",
+   "note": "Slow steelhead fishing, low-to-moderate angler numbers; 37°F; dam 1000 cfs, Pineville 1390.",
+   "rating": "slow",
+   "src": "DSR Dec 28 PM (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
    "date": "2026-12-27",
    "density": "moderate",
    "note": "Slow steelhead fishing, moderate angler numbers; 36–38°F; dam 1000 cfs, Pineville 1430.",
@@ -721,36 +810,9 @@
    "note": "Slow to moderate success across the run, moderate angler numbers; 39°F at 4 PM; dam 750 cfs, Pineville 888.",
    "rating": "slowmod",
    "src": "DSR Dec 19 PM (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-18",
-   "density": "low",
-   "note": "Slow success across the run, very low angler numbers; 39°F at 4 PM; dam 750 cfs, Pineville 1450.",
-   "rating": "slow",
-   "src": "DSR Dec 18 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-18",
-   "density": "low",
-   "note": "Slow success across the run, very low angler numbers; 39°F at 4 PM; dam 750 cfs, Pineville 1450.",
-   "rating": "slow",
-   "src": "DSR Dec 18 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-18",
-   "density": "low",
-   "note": "Slow success across the run, very low angler numbers; 39°F at 4 PM; dam 750 cfs, Pineville 1450.",
-   "rating": "slow",
-   "src": "DSR Dec 18 (whole DSR)",
    "stretch": "dsrLower",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-28 19:52 ET"
+ "updated": "2026-12-29 12:52 ET"
 }
