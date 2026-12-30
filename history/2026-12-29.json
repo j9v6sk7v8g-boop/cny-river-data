@@ -118,6 +118,15 @@
  ],
  "catskills": [
   {
+   "date": "2026-12-28",
+   "note": "Shop still advises not fishing; trout spawning, leave them undisturbed. Streamers listed: Clousers, Deceivers, Buggers in black, white, olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 28",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  },
+  {
    "date": "2026-12-27",
    "note": "Elevated 2140 cfs, 39.4°F, tough wading; fish in slowest deep pools, nymph deep. Midges, BWOs, winter stones; Juju Baetis, Zebra Midge, Blowtorch.",
    "rating": "slowmod",

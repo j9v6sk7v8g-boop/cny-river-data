@@ -1,6 +1,15 @@
 {
  "catskills": [
   {
+   "date": "2026-12-28",
+   "note": "Shop still advises not fishing; trout spawning, leave them undisturbed. Streamers listed: Clousers, Deceivers, Buggers in black, white, olive.",
+   "rating": "slow",
+   "river": "wb",
+   "spawn": true,
+   "src": "West Branch Angler (Orvis) Dec 28",
+   "url": "https://fishingreports.orvis.com/northeast/new-york/delaware-river-west-branch"
+  },
+  {
    "date": "2026-12-27",
    "note": "Elevated 2140 cfs, 39.4°F, tough wading; fish in slowest deep pools, nymph deep. Midges, BWOs, winter stones; Juju Baetis, Zebra Midge, Blowtorch.",
    "rating": "slowmod",
@@ -93,13 +102,14 @@
   "water_src": "Whitaker's Dec 29"
  },
  "errors": [
-  "DSR Dec 28 density reported as 'low to moderate'; recorded as moderate",
-  "On The Water feed fetch failed (server error); newest recorded remains Dec 23",
+  "No new Salmon River reports since last run: DSR newest Dec 28 and Whitaker's newest Dec 29 already recorded",
+  "DSR Dec 28 density 'low to moderate' recorded as moderate",
+  "On The Water newest Dec 23, already recorded",
   "DEC hotline Dec 18–Jan 1 (text as of Dec 16) older than 7 days; skipped",
   "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
   "Dette Flies newest Sep 21 and Beaverkill weekly newest Oct 4: stale",
-  "West Branch Angler (Orvis) last updated Dec 21, already recorded",
-  "Trout Town Flies: no report found by search; no new Catskills shop reports within 10 days"
+  "West Branch Angler (Orvis) water temp listed as 28 with no unit; not recorded",
+  "Trout Town Flies: no report found by search; no other Catskills shop reports within 10 days"
  ],
  "reports": [
   {
@@ -814,5 +824,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-29 12:52 ET"
+ "updated": "2026-12-29 19:52 ET"
 }
