@@ -26,15 +26,42 @@
    "src": "DSR Dec 29 PM (whole DSR)",
    "stretch": "dsrUpper",
    "url": "https://douglastonsalmonrun.com/"
+  },
+  {
+   "date": "2026-12-30",
+   "density": "moderate",
+   "note": "Slow steelhead fishing, moderate angler numbers, a couple browns; 36°F; dam cut 750 to 500 cfs, Pineville 929.",
+   "rating": "slow",
+   "src": "DSR Dec 30 PM (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-30",
+   "density": "moderate",
+   "note": "Slow steelhead fishing, moderate angler numbers, a couple browns; 36°F; dam cut 750 to 500 cfs, Pineville 929.",
+   "rating": "slow",
+   "src": "DSR Dec 30 PM (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-30",
+   "density": "moderate",
+   "note": "Slow steelhead fishing, moderate angler numbers, a couple browns; 36°F; dam cut 750 to 500 cfs, Pineville 929.",
+   "rating": "slow",
+   "src": "DSR Dec 30 PM (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
  "conditions": {
   "crowded": false,
-  "dam_cfs": 1000,
+  "dam_cfs": 500,
   "date": "2026-12-30",
-  "pineville_cfs": 1380,
-  "water_f": 37,
-  "water_src": "DSR Dec 29 PM"
+  "pineville_cfs": 929,
+  "water_f": 36,
+  "water_src": "DSR Dec 30 PM"
  },
  "colors": [
   {
