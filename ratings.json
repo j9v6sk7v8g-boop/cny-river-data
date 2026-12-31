@@ -91,19 +91,20 @@
  "conditions": {
   "crowded": false,
   "dam_cfs": 500,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "pineville_cfs": 929,
   "water_f": 36,
   "water_src": "DSR Dec 30 PM"
  },
  "errors": [
-  "DSR Dec 30: dam release 750 cfs until noon, then 500; 500 recorded as dam_cfs",
-  "Whitaker's newest Dec 29 already recorded; no Dec 30 report yet",
-  "On The Water newest Dec 23, already recorded",
+  "DSR newest report Dec 30 (dam 750 cfs until Dec 31 noon, then 500); already recorded, no Dec 31 report yet",
+  "Whitaker's newest Dec 29 (older than D-1); already recorded",
+  "On The Water newest Dec 23, older than 7 days",
   "DEC hotline Dec 18–Jan 1 (text as of Dec 16) older than 7 days; skipped",
   "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
-  "Dette Flies newest Sep 21 and Beaverkill weekly newest Oct 4: stale",
+  "Dette Flies newest Apr 2024 and Beaverkill weekly newest Oct 4: stale",
   "West Branch Angler (Orvis) Dec 28 already recorded",
+  "Fly Fish Food Beaverkill Dec 27 already recorded; Neversink page now shows Apr 12, stale",
   "Trout Town Flies: no report found by search; no other Catskills shop reports within 10 days found"
  ],
  "reports": [
@@ -691,97 +692,7 @@
    "src": "DSR Dec 21 (whole DSR)",
    "stretch": "dsrUpper",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-20",
-   "note": "Steelhead spread top to bottom in deeper holes, runs, softer edges, inside seams; steady action; dam 750, Pineville 880; 37°F.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 20",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1226"
-  },
-  {
-   "date": "2026-12-20",
-   "note": "Steelhead spread top to bottom in deeper holes, runs, softer edges, inside seams; steady action; dam 750, Pineville 880; 37°F.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 20",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1226"
-  },
-  {
-   "date": "2026-12-20",
-   "note": "Steelhead spread top to bottom in deeper holes, runs, softer edges, inside seams; steady action; dam 750, Pineville 880; 37°F.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 20",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1226"
-  },
-  {
-   "date": "2026-12-20",
-   "note": "Steelhead spread top to bottom in deeper holes, runs, softer edges, inside seams; steady action; dam 750, Pineville 880; 37°F.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 20",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1226"
-  },
-  {
-   "date": "2026-12-20",
-   "note": "Steelhead spread top to bottom in deeper holes, runs, softer edges, inside seams; steady action; dam 750, Pineville 880; 37°F.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 20",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1226"
-  },
-  {
-   "date": "2026-12-20",
-   "note": "Steelhead spread top to bottom in deeper holes, runs, softer edges, inside seams; steady action; dam 750, Pineville 880; 37°F.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 20",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1226"
-  },
-  {
-   "date": "2026-12-20",
-   "note": "Steelhead spread top to bottom in deeper holes, runs, softer edges, inside seams; steady action; dam 750, Pineville 880; 37°F.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 20",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1226"
-  },
-  {
-   "date": "2026-12-20",
-   "density": "moderate",
-   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F at 7 AM; dam 750 cfs, Pineville 880.",
-   "rating": "slowmod",
-   "src": "DSR Dec 20 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-20",
-   "density": "moderate",
-   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F at 7 AM; dam 750 cfs, Pineville 880.",
-   "rating": "slowmod",
-   "src": "DSR Dec 20 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-20",
-   "density": "moderate",
-   "note": "Slow to moderate success across the run, moderate angler numbers; 37°F at 7 AM; dam 750 cfs, Pineville 880.",
-   "rating": "slowmod",
-   "src": "DSR Dec 20 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-30 19:52 ET"
+ "updated": "2026-12-31 12:52 ET"
 }
