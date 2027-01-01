@@ -91,21 +91,21 @@
  "conditions": {
   "crowded": false,
   "dam_cfs": 500,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "pineville_cfs": 697,
   "water_f": 35,
-  "water_src": "DSR Dec 31 PM (dawn reading)"
+  "water_src": "DSR Dec 31 (dawn reading)"
  },
  "errors": [
+  "No new reports dated Jan 1; DSR newest still Dec 31 (already recorded)",
   "Whitaker's Dec 31: holiday closure notice only, no fishing report",
   "On The Water newest Dec 23, older than 7 days; skipped",
   "DEC hotline Dec 18–Jan 1 (text as of Dec 16) older than 7 days; skipped",
   "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
-  "DSR reports name no sections; Dec 31 treated as whole-DSR statement; no colors named",
-  "DSR Dec 31 water temp 35F at dawn, 'just under 37F' at 4 PM; dawn figure recorded",
   "Dette Flies newest Apr 2024 and Beaverkill weekly newest Oct 4: stale",
+  "Fly Fish Food Beaverkill/Neversink pages served stale copies; no new rows",
   "West Branch Angler (Orvis) still Dec 28, already recorded",
-  "Trout Town Flies: no report found by search; no other new Catskills shop reports within 10 days found"
+  "Trout Town Flies: no report found by search; no other Catskills shop reports within 10 days found"
  ],
  "reports": [
   {
@@ -629,97 +629,7 @@
    "src": "DSR Dec 22 (whole DSR)",
    "stretch": "dsrUpper",
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-21",
-   "note": "Steelhead spread top to bottom in deeper holes, larger runs, softer edges, inside seams; steady action; 37°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 21",
-   "stretch": "flyzones",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1227"
-  },
-  {
-   "date": "2026-12-21",
-   "note": "Steelhead spread top to bottom in deeper holes, larger runs, softer edges, inside seams; steady action; 37°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 21",
-   "stretch": "upper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1227"
-  },
-  {
-   "date": "2026-12-21",
-   "note": "Steelhead spread top to bottom in deeper holes, larger runs, softer edges, inside seams; steady action; 37°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 21",
-   "stretch": "middle",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1227"
-  },
-  {
-   "date": "2026-12-21",
-   "note": "Steelhead spread top to bottom in deeper holes, larger runs, softer edges, inside seams; steady action; 37°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 21",
-   "stretch": "pulaski",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1227"
-  },
-  {
-   "date": "2026-12-21",
-   "note": "Steelhead spread top to bottom in deeper holes, larger runs, softer edges, inside seams; steady action; 37°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 21",
-   "stretch": "dsrUpper",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1227"
-  },
-  {
-   "date": "2026-12-21",
-   "note": "Steelhead spread top to bottom in deeper holes, larger runs, softer edges, inside seams; steady action; 37°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 21",
-   "stretch": "dsrMid",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1227"
-  },
-  {
-   "date": "2026-12-21",
-   "note": "Steelhead spread top to bottom in deeper holes, larger runs, softer edges, inside seams; steady action; 37°F; pink worms.",
-   "rating": "scattered",
-   "scope": "river",
-   "src": "Whitaker's Dec 21",
-   "stretch": "dsrLower",
-   "url": "https://whitakers.com/blogs/daily-report/daily-report-1227"
-  },
-  {
-   "date": "2026-12-21",
-   "density": "low",
-   "note": "Slow steelhead fishing, light pressure, 750 cfs release, water 37°F.",
-   "rating": "slow",
-   "src": "DSR Dec 21 (whole DSR)",
-   "stretch": "dsrLower",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-21",
-   "density": "low",
-   "note": "Slow steelhead fishing, light pressure, 750 cfs release, water 37°F.",
-   "rating": "slow",
-   "src": "DSR Dec 21 (whole DSR)",
-   "stretch": "dsrMid",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
-  },
-  {
-   "date": "2026-12-21",
-   "density": "low",
-   "note": "Slow steelhead fishing, light pressure, 750 cfs release, water 37°F.",
-   "rating": "slow",
-   "src": "DSR Dec 21 (whole DSR)",
-   "stretch": "dsrUpper",
-   "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-31 19:52 ET"
+ "updated": "2027-01-01 12:52 ET"
 }
