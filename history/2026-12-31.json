@@ -1,12 +1,40 @@
 {
- "reports": [],
+ "reports": [
+  {
+   "date": "2026-12-31",
+   "density": "low",
+   "note": "Slow steelhead bite; low angler count; dam cut to 500 cfs, water 35–37F.",
+   "rating": "slow",
+   "src": "DSR Dec 31 PM (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-31",
+   "density": "low",
+   "note": "Slow steelhead bite; low angler count; dam cut to 500 cfs, water 35–37F.",
+   "rating": "slow",
+   "src": "DSR Dec 31 PM (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-31",
+   "density": "low",
+   "note": "Slow steelhead bite; low angler count; dam cut to 500 cfs, water 35–37F.",
+   "rating": "slow",
+   "src": "DSR Dec 31 PM (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  }
+ ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 500,
   "date": "2026-12-31",
-  "pineville_cfs": 929,
-  "water_f": 36,
-  "water_src": "DSR Dec 30 PM"
+  "pineville_cfs": 697,
+  "water_f": 35,
+  "water_src": "DSR Dec 31 PM (dawn reading)"
  },
  "colors": [
   {

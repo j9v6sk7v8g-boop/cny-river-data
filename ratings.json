@@ -92,22 +92,49 @@
   "crowded": false,
   "dam_cfs": 500,
   "date": "2026-12-31",
-  "pineville_cfs": 929,
-  "water_f": 36,
-  "water_src": "DSR Dec 30 PM"
+  "pineville_cfs": 697,
+  "water_f": 35,
+  "water_src": "DSR Dec 31 PM (dawn reading)"
  },
  "errors": [
-  "DSR newest report Dec 30 (dam 750 cfs until Dec 31 noon, then 500); already recorded, no Dec 31 report yet",
-  "Whitaker's newest Dec 29 (older than D-1); already recorded",
-  "On The Water newest Dec 23, older than 7 days",
+  "Whitaker's Dec 31: holiday closure notice only, no fishing report",
+  "On The Water newest Dec 23, older than 7 days; skipped",
   "DEC hotline Dec 18–Jan 1 (text as of Dec 16) older than 7 days; skipped",
   "Paul's Guide Service newest Salmon River report Dec 14, older than 7 days; skipped",
+  "DSR reports name no sections; Dec 31 treated as whole-DSR statement; no colors named",
+  "DSR Dec 31 water temp 35F at dawn, 'just under 37F' at 4 PM; dawn figure recorded",
   "Dette Flies newest Apr 2024 and Beaverkill weekly newest Oct 4: stale",
-  "West Branch Angler (Orvis) Dec 28 already recorded",
-  "Fly Fish Food Beaverkill Dec 27 already recorded; Neversink page now shows Apr 12, stale",
-  "Trout Town Flies: no report found by search; no other Catskills shop reports within 10 days found"
+  "West Branch Angler (Orvis) still Dec 28, already recorded",
+  "Trout Town Flies: no report found by search; no other new Catskills shop reports within 10 days found"
  ],
  "reports": [
+  {
+   "date": "2026-12-31",
+   "density": "low",
+   "note": "Slow steelhead bite; low angler count; dam cut to 500 cfs, water 35–37F.",
+   "rating": "slow",
+   "src": "DSR Dec 31 PM (whole DSR)",
+   "stretch": "dsrLower",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-31",
+   "density": "low",
+   "note": "Slow steelhead bite; low angler count; dam cut to 500 cfs, water 35–37F.",
+   "rating": "slow",
+   "src": "DSR Dec 31 PM (whole DSR)",
+   "stretch": "dsrMid",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
+  {
+   "date": "2026-12-31",
+   "density": "low",
+   "note": "Slow steelhead bite; low angler count; dam cut to 500 cfs, water 35–37F.",
+   "rating": "slow",
+   "src": "DSR Dec 31 PM (whole DSR)",
+   "stretch": "dsrUpper",
+   "url": "https://douglastonsalmonrun.com/fishing-reports/"
+  },
   {
    "date": "2026-12-30",
    "density": "moderate",
@@ -694,5 +721,5 @@
    "url": "https://douglastonsalmonrun.com/fishing-reports/"
   }
  ],
- "updated": "2026-12-31 12:52 ET"
+ "updated": "2026-12-31 19:52 ET"
 }
