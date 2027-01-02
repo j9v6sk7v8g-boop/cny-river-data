@@ -1,5 +1,69 @@
 {
- "reports": [],
+ "reports": [
+  {
+   "date": "2026-12-30",
+   "note": "Anglers doing well river-wide; upper reaches slightly better but busier; fish dropping into deep lower pools at 500 cfs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 30",
+   "stretch": "dsrLower",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-30-2026"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Anglers doing well river-wide; upper reaches slightly better but busier; fish dropping into deep lower pools at 500 cfs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 30",
+   "stretch": "dsrMid",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-30-2026"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Anglers doing well river-wide; upper reaches slightly better but busier; fish dropping into deep lower pools at 500 cfs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 30",
+   "stretch": "dsrUpper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-30-2026"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Anglers doing well river-wide; upper reaches slightly better but busier; fish dropping into deep lower pools at 500 cfs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 30",
+   "stretch": "pulaski",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-30-2026"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Anglers doing well river-wide; upper reaches slightly better but busier; fish dropping into deep lower pools at 500 cfs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 30",
+   "stretch": "middle",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-30-2026"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Anglers doing well river-wide; upper reaches slightly better but busier; fish dropping into deep lower pools at 500 cfs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 30",
+   "stretch": "upper",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-30-2026"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Anglers doing well river-wide; upper reaches slightly better but busier; fish dropping into deep lower pools at 500 cfs.",
+   "rating": "good",
+   "scope": "river",
+   "src": "On The Water Dec 30",
+   "stretch": "flyzones",
+   "url": "https://onthewater.com/fishing-reports/2026/12/upstate-and-western-new-york-fishing-report-december-30-2026"
+  }
+ ],
  "conditions": {
   "crowded": false,
   "dam_cfs": 500,
@@ -18,6 +82,51 @@
    "color": "pink",
    "date": "2026-12-27",
    "src": "Whitaker's Dec 27"
+  },
+  {
+   "color": "white egg sacs",
+   "date": "2026-12-30",
+   "src": "On The Water Dec 30"
+  },
+  {
+   "color": "blue egg sacs",
+   "date": "2026-12-30",
+   "src": "On The Water Dec 30"
+  },
+  {
+   "color": "purple egg sacs",
+   "date": "2026-12-30",
+   "src": "On The Water Dec 30"
+  },
+  {
+   "color": "pink egg sacs",
+   "date": "2026-12-30",
+   "src": "On The Water Dec 30"
+  },
+  {
+   "color": "natural beads",
+   "date": "2026-12-30",
+   "src": "On The Water Dec 30"
+  },
+  {
+   "color": "SUV Tangerine bead",
+   "date": "2026-12-30",
+   "src": "On The Water Dec 30"
+  },
+  {
+   "color": "Chrome Crank bead",
+   "date": "2026-12-30",
+   "src": "On The Water Dec 30"
+  },
+  {
+   "color": "Showstopper bead",
+   "date": "2026-12-30",
+   "src": "On The Water Dec 30"
+  },
+  {
+   "color": "Muskegon Madness bead",
+   "date": "2026-12-30",
+   "src": "On The Water Dec 30"
   }
  ],
  "catskills": [
